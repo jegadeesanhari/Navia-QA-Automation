@@ -1,0 +1,21 @@
+global:
+  resolve_timeout: 5m
+
+route:
+  receiver: navia-webhook
+
+  group_by:
+    - alertname
+    - instance
+    - severity
+
+  group_wait: 10s
+  group_interval: 15s
+  repeat_interval: 1h
+
+receivers:
+  - name: navia-webhook
+
+    webhook_configs:
+      - url: "http://127.0.0.1:8001/webhook"
+        send_resolved: true

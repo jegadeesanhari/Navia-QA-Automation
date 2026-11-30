@@ -1,0 +1,159 @@
+groups:
+  - name: navia-recording-rules
+    rules:
+      - record: navia:cpu_usage_percent
+        expr: 100 * (1 - avg by(instance) (rate(node_cpu_seconds_total{job="node",mode="idle"}[1m])))
+
+      - record: navia:ram_usage_percent
+        expr: 100 * (1 - node_memory_MemAvailable_bytes{job="node"} / node_memory_MemTotal_bytes{job="node"})
+
+      - record: navia:disk_utilization_percent
+        expr: 100 * rate(node_disk_io_time_seconds_total{job="node",device!~"loop.*|ram.*"}[1m])
+
+      - record: navia:filesystem_usage_percent
+        expr: 100 * (1 - node_filesystem_avail_bytes{job="node",mountpoint="/"} / node_filesystem_size_bytes{job="node",mountpoint="/"})
+
+  - name: navia-cpu-alerts
+    rules:
+      - alert: CPUUsageWarning
+        expr: navia:cpu_usage_percent >= 60 and navia:cpu_usage_percent < 70
+        for: 3m
+        labels:
+          severity: warning
+        annotations:
+          summary: "CPU usage reached warning threshold"
+          description: "CPU usage is {{ $value }} percent."
+
+      - alert: CPUUsageHigh
+        expr: navia:cpu_usage_percent >= 70 and navia:cpu_usage_percent < 80
+        for: 3m
+        labels:
+          severity: high
+        annotations:
+          summary: "CPU usage reached high threshold"
+          description: "CPU usage is {{ $value }} percent."
+
+      - alert: CPUUsageCritical
+        expr: navia:cpu_usage_percent >= 80
+        for: 3m
+        labels:
+          severity: critical
+        annotations:
+          summary: "CPU usage reached critical threshold"
+          description: "CPU usage is {{ $value }} percent."
+
+  - name: navia-ram-alerts
+    rules:
+      - alert: RAMUsageWarning
+        expr: navia:ram_usage_percent >= 60 and navia:ram_usage_percent < 70
+        for: 3m
+        labels:
+          severity: warning
+        annotations:
+          summary: "RAM usage reached warning threshold"
+          description: "RAM usage is {{ $value }} percent."
+
+      - alert: RAMUsageHigh
+        expr: navia:ram_usage_percent >= 70 and navia:ram_usage_percent < 80
+        for: 3m
+        labels:
+          severity: high
+        annotations:
+          summary: "RAM usage reached high threshold"
+          description: "RAM usage is {{ $value }} percent."
+
+      - alert: RAMUsageCritical
+        expr: navia:ram_usage_percent >= 80
+        for: 3m
+        labels:
+          severity: critical
+        annotations:
+          summary: "RAM usage reached critical threshold"
+          description: "RAM usage is {{ $value }} percent."
+
+  - name: navia-disk-alerts
+    rules:
+      - alert: DiskUtilizationWarning
+        expr: navia:disk_utilization_percent >= 60 and navia:disk_utilization_percent < 70
+        for: 3m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Disk utilization reached warning threshold"
+          description: "Device {{ $labels.device }} utilization is {{ $value }} percent."
+
+      - alert: DiskUtilizationHigh
+        expr: navia:disk_utilization_percent >= 70 and navia:disk_utilization_percent < 80
+        for: 3m
+        labels:
+          severity: high
+        annotations:
+          summary: "Disk utilization reached high threshold"
+          description: "Device {{ $labels.device }} utilization is {{ $value }} percent."
+
+      - alert: DiskUtilizationCritical
+        expr: navia:disk_utilization_percent >= 80
+        for: 3m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Disk utilization reached critical threshold"
+          description: "Device {{ $labels.device }} utilization is {{ $value }} percent."
+
+  - name: navia-thread-alerts
+    rules:
+      - alert: BackendThreadWarning
+        expr: namedprocess_namegroup_num_threads{job="process",groupname="navia-backend"} >= 1.3 and namedprocess_namegroup_num_threads{job="process",groupname="navia-backend"} < 1.5
+        for: 3m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Backend thread count increased by 30 percent"
+          description: "Current thread count is {{ $value }}."
+
+      - alert: BackendThreadHigh
+        expr: namedprocess_namegroup_num_threads{job="process",groupname="navia-backend"} >= 1.5 and namedprocess_namegroup_num_threads{job="process",groupname="navia-backend"} < 2
+        for: 3m
+        labels:
+          severity: high
+        annotations:
+          summary: "Backend thread count increased by 50 percent"
+          description: "Current thread count is {{ $value }}."
+
+      - alert: BackendThreadCritical
+        expr: namedprocess_namegroup_num_threads{job="process",groupname="navia-backend"} >= 2
+        for: 3m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Backend thread count increased by 100 percent"
+          description: "Current thread count is {{ $value }}."
+
+  - name: navia-availability-alerts
+    rules:
+      - alert: BackendUnavailable
+        expr: probe_success{job="navia-backend"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Navia backend is unavailable"
+          description: "Backend HTTP probe has failed for two minutes."
+
+      - alert: MonitoringTargetDown
+        expr: up == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Monitoring target unavailable"
+          description: "Target {{ $labels.instance }} is unreachable."
+
+      - alert: BackendProbeMissing
+        expr: absent(probe_success{job="navia-backend"})
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Backend probe metric is missing"
+          description: "Prometheus is not receiving backend probe metrics."

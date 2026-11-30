@@ -1,0 +1,61 @@
+
+# Node.js dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.jks
+
+# Build output
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Allure reports and raw results
+/allure-results*/
+/allure-report*/
+
+# Playwright reports and execution artifacts
+/playwright-report*/
+/test-results*/
+/blob-report*/
+/playwright/.auth/
+
+# Assessment execution evidence
+/evidence/
+
+# Mobile application binaries
+*.apk
+*.aab
+*.ipa
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.pid
+*.tmp
+
+# Archive files
+*.zip
+*.tar.gz
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini

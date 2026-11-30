@@ -1,0 +1,17 @@
+[Unit]
+Description=Navia Monitoring Test Backend
+After=network.target
+
+[Service]
+Type=simple
+User=navia-backend
+Group=navia-backend
+WorkingDirectory=/opt/navia-backend
+ExecStart=/usr/bin/python3 -u /opt/navia-backend/navia_backend.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
