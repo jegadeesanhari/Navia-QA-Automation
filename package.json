@@ -4,7 +4,14 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "npm run test:android && npm run test:monitoring",
+    "typecheck": "tsc --noEmit",
+    "test:android": "wdio run mobile/config/wdio.android.conf.ts",
+    "test:android:smoke": "wdio run mobile/config/wdio.android.conf.ts --spec mobile/tests/android/authentication.spec.ts",
+    "test:monitoring": "playwright test --workers=1 --retries=0",
+    "test:monitoring:smoke": "playwright test --grep \"S07 -|S10 -|S13 -\" --workers=1 --retries=0",
+    "report:android": "allure generate allure-results --clean -o allure-report-android",
+    "report:monitoring": "allure generate allure-results-monitoring --clean -o allure-report-monitoring"
   },
   "keywords": [],
   "type": "commonjs",
