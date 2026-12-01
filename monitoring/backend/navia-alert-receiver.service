@@ -1,0 +1,15 @@
+[Unit]
+Description=Navia Alert Notification Receiver
+After=network.target
+RequiresMountsFor=/mnt/d
+
+[Service]
+Type=simple
+User=jegad
+WorkingDirectory=/mnt/d/VS_Code_Workspace/Playwright_Learning/Navia-Assessment/Navia-QA-Automation
+ExecStart=/usr/bin/python3 -u monitoring/backend/alert_receiver.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
