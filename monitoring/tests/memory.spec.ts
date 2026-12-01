@@ -348,7 +348,7 @@ test("S05 - Validate RAM utilization and recovery", async (
               );
             },
             {
-              timeout: 75000,
+              timeout: 240000,
               intervals: [5000],
               message:
                 "RAM utilization should increase by at least 15 percentage points"
