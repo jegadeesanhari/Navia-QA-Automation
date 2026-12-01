@@ -1,0 +1,8 @@
+{
+  "result": {
+    "exitCode": 0,
+    "stdout": "Adaptive cpu started, target=65%, initial=65, allocated=0 MiB\nMetric=9.64% target=65% duty=65% allocated=0 MiB available=1250.7 MiB\nMetric=21.48% target=65% duty=65% allocated=0 MiB available=1252.4 MiB\nMetric=41.84% target=65% duty=65% allocated=0 MiB available=1256.3 MiB\nMetric=63.19% target=65% duty=65% allocated=0 MiB available=1243.3 MiB\nMetric=70.57% target=65% duty=65% allocated=0 MiB available=1258.3 MiB\nMetric=69.68% target=65% duty=60% allocated=0 MiB available=1259.3 MiB\nMetric=67.89% target=65% duty=60% allocated=0 MiB available=1260.7 MiB\nMetric=62.59% target=65% duty=60% allocated=0 MiB available=1257.9 MiB\nMetric=61.84% target=65% duty=60% allocated=0 MiB available=1256.8 MiB\nMetric=62.47% target=65% duty=65% allocated=0 MiB available=1253.2 MiB\nMetric=63.86% target=65% duty=65% allocated=0 MiB available=1255.9 MiB\nMetric=65.43% target=65% duty=65% allocated=0 MiB available=1254.8 MiB\nMetric=66.30% target=65% duty=65% allocated=0 MiB available=1251.1 MiB\nMetric=66.32% target=65% duty=65% allocated=0 MiB available=1265.1 MiB\nMetric=66.46% target=65% duty=65% allocated=0 MiB available=1266.3 MiB\nMetric=66.56% target=65% duty=65% allocated=0 MiB available=1257.7 MiB\nMetric=66.58% target=65% duty=65% allocated=0 MiB available=1261.9 MiB\nMetric=66.49% target=65% duty=65% allocated=0 MiB available=1249.9 MiB\nCPU workers released\n",
+    "stderr": ""
+  },
+  "error": null
+}

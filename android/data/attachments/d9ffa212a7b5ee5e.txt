@@ -1,0 +1,7 @@
+Test case: A11 - Prevent duplicate order submission
+Execution status: Failed
+Failure reason: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+Expected: [32m1[39m
+Received: [31m2[39m
+Evidence file prefix: evidence/android/A11_-_Prevent_duplicate_order_submission_1795972764219

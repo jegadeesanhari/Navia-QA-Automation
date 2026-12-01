@@ -1,0 +1,5 @@
+{
+  "exitCode": 0,
+  "stdout": "stress-ng: info:  [11642] setting to a 1 min 30 secs run per stressor\nstress-ng: info:  [11642] dispatching hogs: 1 cpu\nstress-ng: info:  [11643] cpu: for stable load results, select a specific cpu stress method with --cpu-method other than 'all'\nstress-ng: info:  [11643] cpu: CPU affinity probably set, this can affect CPU loading\nstress-ng: metrc: [11642] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s\nstress-ng: metrc: [11642]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)\nstress-ng: metrc: [11642] cpu              126674     90.01     80.37      0.05      1407.40        1575.13\nstress-ng: info:  [11642] skipped: 0\nstress-ng: info:  [11642] passed: 1: cpu (1)\nstress-ng: info:  [11642] failed: 0\nstress-ng: info:  [11642] metrics untrustworthy: 0\nstress-ng: info:  [11642] successful run completed in 1 min 30.01 secs\n",
+  "stderr": ""
+}

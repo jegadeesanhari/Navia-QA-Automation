@@ -1,0 +1,21 @@
+Baseline readiness: 15.60%
+Baseline: 15.60%
+CPU workload started
+Under workload: 15.60%
+Under workload: 15.60%
+Under workload: 15.60%
+Under workload: 27.07%
+Under workload: 27.07%
+Under workload: 27.07%
+Under workload: 39.07%
+CPU workload completed
+Recovery: 51.65%
+Recovery: 51.65%
+Recovery: 44.32%
+Recovery: 44.32%
+Recovery: 44.32%
+Recovery: 28.23%
+Recovery: 28.23%
+Recovery: 28.23%
+Recovery: 12.30%
+S02 - CPU monitoring validated

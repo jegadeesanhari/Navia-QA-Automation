@@ -1,0 +1,112 @@
+{
+  phase: 'baseline',
+  timestamp: '2026-12-01T10:43:53.414Z',
+  cpu: 3.4444444444444446,
+  threads: 1,
+  probe: 1,
+  duration: 0.0047997
+}
+{
+  phase: 'load-2',
+  timestamp: '2026-12-01T10:43:53.490Z',
+  cpu: 3.4444444444444446,
+  threads: 1,
+  probe: 1,
+  duration: 0.0047997
+}
+{
+  phase: 'load-2',
+  timestamp: '2026-12-01T10:44:04.176Z',
+  cpu: 0.17777777777777792,
+  threads: 1,
+  probe: 1,
+  duration: 0.0047997
+}
+{
+  phase: 'load-2',
+  timestamp: '2026-12-01T10:44:14.200Z',
+  cpu: 0.17777777777777792,
+  threads: 1,
+  probe: 1,
+  duration: 0.0009986
+}
+{
+  phase: 'load-2',
+  timestamp: '2026-12-01T10:44:24.225Z',
+  cpu: 0.35555555555555585,
+  threads: 1,
+  probe: 1,
+  duration: 0.0027529
+}
+{
+  phase: 'load-2',
+  timestamp: '2026-12-01T10:44:34.405Z',
+  cpu: 0.5333333333333332,
+  threads: 1,
+  probe: 1,
+  duration: 0.0027529
+}
+{
+  phase: 'load-2',
+  timestamp: '2026-12-01T10:44:44.441Z',
+  cpu: 0.5333333333333332,
+  threads: 1,
+  probe: 1,
+  duration: 0.0019606
+}
+{
+  phase: 'load-8',
+  timestamp: '2026-12-01T10:44:54.504Z',
+  cpu: 0.5777777777777773,
+  threads: 1,
+  probe: 1,
+  duration: 0.065117499
+}
+{
+  phase: 'load-8',
+  timestamp: '2026-12-01T10:45:04.531Z',
+  cpu: 0.9111111111111103,
+  threads: 2,
+  probe: 1,
+  duration: 0.065117499
+}
+{
+  phase: 'load-8',
+  timestamp: '2026-12-01T10:45:14.589Z',
+  cpu: 0.9111111111111103,
+  threads: 2,
+  probe: 1,
+  duration: 0.0023977
+}
+{
+  phase: 'load-8',
+  timestamp: '2026-12-01T10:45:24.640Z',
+  cpu: 1.4888888888888885,
+  threads: 1,
+  probe: 1,
+  duration: 0.0041091
+}
+{
+  phase: 'load-8',
+  timestamp: '2026-12-01T10:45:34.683Z',
+  cpu: 2.0888888888888886,
+  threads: 1,
+  probe: 1,
+  duration: 0.0041091
+}
+{
+  phase: 'load-8',
+  timestamp: '2026-12-01T10:45:44.700Z',
+  cpu: 2.0888888888888886,
+  threads: 1,
+  probe: 1,
+  duration: 0.0024568
+}
+{
+  phase: 'recovery',
+  timestamp: '2026-12-01T10:45:54.738Z',
+  cpu: 2.644444444444444,
+  threads: 1,
+  probe: 1,
+  duration: 0.0020836
+}

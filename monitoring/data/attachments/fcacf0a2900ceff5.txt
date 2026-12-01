@@ -1,0 +1,3 @@
+Baseline: PID 8797, RSS Linux 18.91 MiB, Prometheus 18.93 MiB; VSZ Linux 317.81 MiB, Prometheus 317.81 MiB
+After backend activity: PID 8797, RSS Linux 18.91 MiB, Prometheus 18.93 MiB; VSZ Linux 317.81 MiB, Prometheus 317.81 MiB
+S06 - Backend process memory monitoring validated

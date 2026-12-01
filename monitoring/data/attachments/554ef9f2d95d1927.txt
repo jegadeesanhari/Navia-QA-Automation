@@ -1,0 +1,28 @@
+Readiness: Prometheus 31.33%, Linux 32.74%, swap used 290.40 MiB
+Baseline: Prometheus 31.33%, Linux 32.94%, swap used 290.40 MiB
+RAM workload configuration: {
+  baselineUsage: 31.328558107124927,
+  totalMemoryMiB: 1905.99609375,
+  availableMemoryMiB: 1278.1953125,
+  allocationMiB: 400,
+  targetUsage: 46.32855810712493,
+  estimatedUsage: 52.314959984424156,
+  holdDurationSeconds: 90
+}
+Memory workload: 400 MiB, hold duration: 90s, maximum execution: 270s, active holding: false
+Under workload: Prometheus 31.33%, Linux 33.62%, swap used 290.40 MiB
+Under workload: Prometheus 42.64%, Linux 43.01%, swap used 286.19 MiB
+Under workload: Prometheus 42.64%, Linux 44.81%, swap used 285.53 MiB
+Under workload: Prometheus 45.84%, Linux 46.76%, swap used 283.31 MiB
+Under workload: Prometheus 48.06%, Linux 48.87%, swap used 282.88 MiB
+Required RAM utilization increase validated
+Memory workload exit code: 124
+Memory workload stdout:
+ Allocating 400 MiB
+
+Memory workload stderr:
+ 
+Cleanup RAM usage: 31.79%
+Recovery: Prometheus 31.79%, Linux 32.00%, swap used 282.67 MiB
+Final recovery: Prometheus 31.79%, Linux 32.61%, swap used 282.67 MiB
+S05 - RAM utilization and recovery validated

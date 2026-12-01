@@ -1,0 +1,478 @@
+{
+  "scenario": {
+    "name": "High",
+    "load": 75,
+    "target": 75,
+    "minimum": 70,
+    "maximum": 80,
+    "alertName": "CPUUsageHigh",
+    "severity": "high"
+  },
+  "startedAt": "2026-12-01T10:55:46.424Z",
+  "completedAt": "2026-12-01T11:00:45.412Z",
+  "samples": [
+    {
+      "timestamp": "2026-12-01T10:55:46.442Z",
+      "phase": "Baseline",
+      "cpuUsagePercent": 8.933333333333305
+    },
+    {
+      "timestamp": "2026-12-01T10:55:47.291Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 8.933333333333305
+    },
+    {
+      "timestamp": "2026-12-01T10:55:52.617Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 8.933333333333305
+    },
+    {
+      "timestamp": "2026-12-01T10:55:57.994Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 18.177777777777425
+    },
+    {
+      "timestamp": "2026-12-01T10:56:03.275Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 18.177777777777425
+    },
+    {
+      "timestamp": "2026-12-01T10:56:08.530Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 18.177777777777425
+    },
+    {
+      "timestamp": "2026-12-01T10:56:13.769Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 42.23333333333359
+    },
+    {
+      "timestamp": "2026-12-01T10:56:19.020Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 42.23333333333359
+    },
+    {
+      "timestamp": "2026-12-01T10:56:24.283Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 42.23333333333359
+    },
+    {
+      "timestamp": "2026-12-01T10:56:29.539Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 66.16666666666687
+    },
+    {
+      "timestamp": "2026-12-01T10:56:34.781Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 66.16666666666687
+    },
+    {
+      "timestamp": "2026-12-01T10:56:40.136Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 66.16666666666687
+    },
+    {
+      "timestamp": "2026-12-01T10:56:45.647Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 75.68888888888877
+    },
+    {
+      "timestamp": "2026-12-01T10:56:46.471Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.68888888888877
+    },
+    {
+      "timestamp": "2026-12-01T10:56:51.974Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.68888888888877
+    },
+    {
+      "timestamp": "2026-12-01T10:56:57.538Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.68888888888877
+    },
+    {
+      "timestamp": "2026-12-01T10:57:02.902Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.82222222222198
+    },
+    {
+      "timestamp": "2026-12-01T10:57:08.254Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.82222222222198
+    },
+    {
+      "timestamp": "2026-12-01T10:57:13.518Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.411111111111
+    },
+    {
+      "timestamp": "2026-12-01T10:57:18.785Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.411111111111
+    },
+    {
+      "timestamp": "2026-12-01T10:57:24.044Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.411111111111
+    },
+    {
+      "timestamp": "2026-12-01T10:57:29.386Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.37777777777896
+    },
+    {
+      "timestamp": "2026-12-01T10:57:34.634Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.37777777777896
+    },
+    {
+      "timestamp": "2026-12-01T10:57:39.899Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.37777777777896
+    },
+    {
+      "timestamp": "2026-12-01T10:57:45.239Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.33333333333354
+    },
+    {
+      "timestamp": "2026-12-01T10:57:50.499Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.33333333333354
+    },
+    {
+      "timestamp": "2026-12-01T10:57:55.809Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.33333333333354
+    },
+    {
+      "timestamp": "2026-12-01T10:58:01.064Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.8000000000003
+    },
+    {
+      "timestamp": "2026-12-01T10:58:06.345Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.8000000000003
+    },
+    {
+      "timestamp": "2026-12-01T10:58:12.085Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.8000000000003
+    },
+    {
+      "timestamp": "2026-12-01T10:58:17.942Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.89999999999944
+    },
+    {
+      "timestamp": "2026-12-01T10:58:23.566Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.89999999999944
+    },
+    {
+      "timestamp": "2026-12-01T10:58:28.824Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.90000000000045
+    },
+    {
+      "timestamp": "2026-12-01T10:58:34.079Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.90000000000045
+    },
+    {
+      "timestamp": "2026-12-01T10:58:39.353Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.90000000000045
+    },
+    {
+      "timestamp": "2026-12-01T10:58:44.748Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.98888888888926
+    },
+    {
+      "timestamp": "2026-12-01T10:58:50.041Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.98888888888926
+    },
+    {
+      "timestamp": "2026-12-01T10:58:55.456Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.98888888888926
+    },
+    {
+      "timestamp": "2026-12-01T10:59:00.732Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.9999999999996
+    },
+    {
+      "timestamp": "2026-12-01T10:59:06.031Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.9999999999996
+    },
+    {
+      "timestamp": "2026-12-01T10:59:11.270Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.9999999999996
+    },
+    {
+      "timestamp": "2026-12-01T10:59:16.577Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.93333333333248
+    },
+    {
+      "timestamp": "2026-12-01T10:59:21.845Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.93333333333248
+    },
+    {
+      "timestamp": "2026-12-01T10:59:27.104Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 75.93333333333248
+    },
+    {
+      "timestamp": "2026-12-01T10:59:32.360Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 76.01111111111095
+    },
+    {
+      "timestamp": "2026-12-01T10:59:37.631Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 76.01111111111095
+    },
+    {
+      "timestamp": "2026-12-01T10:59:42.876Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 76.01111111111095
+    },
+    {
+      "timestamp": "2026-12-01T10:59:48.141Z",
+      "phase": "Waiting for firing",
+      "cpuUsagePercent": 76.14444444444517
+    },
+    {
+      "timestamp": "2026-12-01T11:00:45.363Z",
+      "phase": "Recovery",
+      "cpuUsagePercent": 7.977777777777106
+    }
+  ],
+  "alertEvidence": [
+    {
+      "timestamp": "2026-12-01T10:55:46.528Z",
+      "state": "rule-configuration-validated",
+      "details": {
+        "state": "inactive",
+        "name": "CPUUsageHigh",
+        "query": "navia:cpu_usage_percent >= 70 and navia:cpu_usage_percent < 80",
+        "duration": 180,
+        "keepFiringFor": 0,
+        "labels": {
+          "severity": "high"
+        },
+        "annotations": {
+          "description": "CPU usage is {{ $value }} percent.",
+          "summary": "CPU usage reached high threshold"
+        },
+        "alerts": [],
+        "health": "ok",
+        "evaluationTime": 0.0001219,
+        "lastEvaluation": "2026-12-01T10:55:43.716363598Z",
+        "type": "alerting"
+      }
+    },
+    {
+      "timestamp": "2026-12-01T10:56:46.036Z",
+      "state": "pending",
+      "details": [
+        {
+          "metric": {
+            "__name__": "ALERTS",
+            "alertname": "CPUUsageHigh",
+            "alertstate": "pending",
+            "instance": "localhost:9100",
+            "severity": "high"
+          },
+          "value": [
+            1796122606.031,
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-01T10:56:46.047Z",
+      "state": "pending-activation",
+      "details": {
+        "labels": {
+          "alertname": "CPUUsageHigh",
+          "instance": "localhost:9100",
+          "severity": "high"
+        },
+        "annotations": {
+          "description": "CPU usage is 75.68888888888877 percent.",
+          "summary": "CPU usage reached high threshold"
+        },
+        "state": "pending",
+        "activeAt": "2026-12-01T10:56:43.713931504Z",
+        "value": "7.568888888888877e+01"
+      }
+    },
+    {
+      "timestamp": "2026-12-01T10:59:48.149Z",
+      "state": "persistence-validated",
+      "details": {
+        "pendingActiveAt": "2026-12-01T10:56:43.713931504Z",
+        "firingObservedAt": "2026-12-01T10:59:48.149Z",
+        "persistenceDurationMs": 184436,
+        "alert": {
+          "labels": {
+            "alertname": "CPUUsageHigh",
+            "instance": "localhost:9100",
+            "severity": "high"
+          },
+          "annotations": {
+            "description": "CPU usage is 76.14444444444517 percent.",
+            "summary": "CPU usage reached high threshold"
+          },
+          "state": "firing",
+          "activeAt": "2026-12-01T10:56:43.713931504Z",
+          "value": "7.614444444444517e+01"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-01T10:59:48.414Z",
+      "state": "alertmanager-active",
+      "details": {
+        "annotations": {
+          "description": "CPU usage is 76.14444444444517 percent.",
+          "summary": "CPU usage reached high threshold"
+        },
+        "endsAt": "2026-12-01T11:03:43.713Z",
+        "fingerprint": "cc6545dd33de797e",
+        "receivers": [
+          {
+            "name": "navia-webhook"
+          }
+        ],
+        "startsAt": "2026-12-01T10:59:43.713Z",
+        "status": {
+          "inhibitedBy": [],
+          "mutedBy": [],
+          "silencedBy": [],
+          "state": "active"
+        },
+        "updatedAt": "2026-12-01T10:59:43.715Z",
+        "generatorURL": "http://DESKTOP-JI9086A:9090/graph?g0.expr=navia%3Acpu_usage_percent+%3E%3D+70+and+navia%3Acpu_usage_percent+%3C+80&g0.tab=1",
+        "labels": {
+          "alertname": "CPUUsageHigh",
+          "instance": "localhost:9100",
+          "severity": "high"
+        }
+      }
+    },
+    {
+      "timestamp": "2026-12-01T10:59:54.058Z",
+      "state": "notification-firing",
+      "details": [
+        {
+          "received_at": "2026-12-01T10:59:53.721783+00:00",
+          "payload": {
+            "receiver": "navia-webhook",
+            "status": "firing",
+            "alerts": [
+              {
+                "status": "firing",
+                "labels": {
+                  "alertname": "CPUUsageHigh",
+                  "instance": "localhost:9100",
+                  "severity": "high"
+                },
+                "annotations": {
+                  "description": "CPU usage is 76.14444444444517 percent.",
+                  "summary": "CPU usage reached high threshold"
+                },
+                "startsAt": "2026-12-01T10:59:43.713Z",
+                "endsAt": "0001-01-01T00:00:00Z",
+                "generatorURL": "http://DESKTOP-JI9086A:9090/graph?g0.expr=navia%3Acpu_usage_percent+%3E%3D+70+and+navia%3Acpu_usage_percent+%3C+80&g0.tab=1",
+                "fingerprint": "cc6545dd33de797e"
+              }
+            ],
+            "groupLabels": {
+              "alertname": "CPUUsageHigh",
+              "instance": "localhost:9100",
+              "severity": "high"
+            },
+            "commonLabels": {
+              "alertname": "CPUUsageHigh",
+              "instance": "localhost:9100",
+              "severity": "high"
+            },
+            "commonAnnotations": {
+              "description": "CPU usage is 76.14444444444517 percent.",
+              "summary": "CPU usage reached high threshold"
+            },
+            "externalURL": "http://DESKTOP-JI9086A:9093",
+            "version": "4",
+            "groupKey": "{}:{alertname=\"CPUUsageHigh\", instance=\"localhost:9100\", severity=\"high\"}",
+            "truncatedAlerts": 0
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-01T11:00:45.412Z",
+      "state": "notification-resolved",
+      "details": [
+        {
+          "received_at": "2026-12-01T11:00:23.718547+00:00",
+          "payload": {
+            "receiver": "navia-webhook",
+            "status": "resolved",
+            "alerts": [
+              {
+                "status": "resolved",
+                "labels": {
+                  "alertname": "CPUUsageHigh",
+                  "instance": "localhost:9100",
+                  "severity": "high"
+                },
+                "annotations": {
+                  "description": "CPU usage is 75.34444444444489 percent.",
+                  "summary": "CPU usage reached high threshold"
+                },
+                "startsAt": "2026-12-01T10:59:43.713Z",
+                "endsAt": "2026-12-01T11:00:13.713Z",
+                "generatorURL": "http://DESKTOP-JI9086A:9090/graph?g0.expr=navia%3Acpu_usage_percent+%3E%3D+70+and+navia%3Acpu_usage_percent+%3C+80&g0.tab=1",
+                "fingerprint": "cc6545dd33de797e"
+              }
+            ],
+            "groupLabels": {
+              "alertname": "CPUUsageHigh",
+              "instance": "localhost:9100",
+              "severity": "high"
+            },
+            "commonLabels": {
+              "alertname": "CPUUsageHigh",
+              "instance": "localhost:9100",
+              "severity": "high"
+            },
+            "commonAnnotations": {
+              "description": "CPU usage is 75.34444444444489 percent.",
+              "summary": "CPU usage reached high threshold"
+            },
+            "externalURL": "http://DESKTOP-JI9086A:9093",
+            "version": "4",
+            "groupKey": "{}:{alertname=\"CPUUsageHigh\", instance=\"localhost:9100\", severity=\"high\"}",
+            "truncatedAlerts": 0
+          }
+        }
+      ]
+    }
+  ],
+  "firingFingerprint": "cc6545dd33de797e",
+  "firingStartsAt": "2026-12-01T10:59:43.713Z",
+  "pendingActiveAt": "2026-12-01T10:56:43.713931504Z",
+  "firingObservedAt": "2026-12-01T10:59:48.149Z"
+}

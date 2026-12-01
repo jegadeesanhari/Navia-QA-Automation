@@ -1,0 +1,36 @@
+[
+  {
+    "scenario": "Healthy metric",
+    "result": {
+      "status": "healthy",
+      "reason": "Backend probe successful",
+      "checkedAt": "2026-12-01T10:43:50.146Z",
+      "value": 1,
+      "ageSeconds": 0
+    }
+  },
+  {
+    "scenario": "Unhealthy metric",
+    "result": {
+      "status": "unhealthy",
+      "reason": "Backend probe unsuccessful",
+      "checkedAt": "2026-12-01T10:43:50.146Z"
+    }
+  },
+  {
+    "scenario": "Missing metric",
+    "result": {
+      "status": "unhealthy",
+      "reason": "Missing or ambiguous probe metric",
+      "checkedAt": "2026-12-01T10:43:50.146Z"
+    }
+  },
+  {
+    "scenario": "Stale metric",
+    "result": {
+      "status": "unhealthy",
+      "reason": "Stale or invalid probe timestamp",
+      "checkedAt": "2026-12-01T10:43:50.146Z"
+    }
+  }
+]

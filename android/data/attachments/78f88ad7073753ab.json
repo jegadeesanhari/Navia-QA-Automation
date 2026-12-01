@@ -1,0 +1,45 @@
+{
+  "holdings": [
+    {
+      "symbol": "AAPL",
+      "quantity": 12,
+      "averageCost": "$150.00",
+      "marketValue": "$2,262.00",
+      "costBasis": "1800.00",
+      "expectedPnl": "462.00",
+      "actualPnl": "+$462.00",
+      "difference": 0,
+      "tolerance": 0.07
+    },
+    {
+      "symbol": "TSLA",
+      "quantity": 8,
+      "averageCost": "$280.00",
+      "marketValue": "$1,949.28",
+      "costBasis": "2240.00",
+      "expectedPnl": "-290.72",
+      "actualPnl": "−$290.72",
+      "difference": 0,
+      "tolerance": 0.05
+    },
+    {
+      "symbol": "ETH",
+      "quantity": 3.5,
+      "averageCost": "$2,400.00",
+      "marketValue": "$10,781.82",
+      "costBasis": "8400.00",
+      "expectedPnl": "2381.82",
+      "actualPnl": "+$2,381.82",
+      "difference": 0,
+      "tolerance": 0.0275
+    }
+  ],
+  "totalCostBasis": 12440,
+  "expectedTotalValue": 14993.099999999999,
+  "actualTotalValue": 14993.1,
+  "expectedTotalPnl": 2553.1000000000004,
+  "actualTotalPnl": 2553.1,
+  "totalTolerance": 0.1575,
+  "expectedPercentage": 20.52,
+  "actualPercentage": 20.52
+}

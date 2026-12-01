@@ -1,0 +1,11 @@
+{
+  "symbol": "ETH",
+  "quantity": 3.5,
+  "averageCost": "$2,400.00",
+  "marketValue": "$10,781.82",
+  "costBasis": "8400.00",
+  "expectedPnl": "2381.82",
+  "actualPnl": "+$2,381.82",
+  "difference": 0,
+  "tolerance": 0.0275
+}

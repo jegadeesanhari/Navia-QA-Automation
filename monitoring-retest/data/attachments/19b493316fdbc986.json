@@ -1,0 +1,5 @@
+{
+  "exitCode": 0,
+  "stdout": "Allocating 400 MiB\nTouched 419430400 bytes\nAllocation completed in 4.55s\nHolding memory for 90s\nMemory released\nTotal execution: 94.59s\n",
+  "stderr": ""
+}

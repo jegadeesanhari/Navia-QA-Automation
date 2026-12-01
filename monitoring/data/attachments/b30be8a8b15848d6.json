@@ -1,0 +1,197 @@
+[
+  {
+    "timestamp": "2026-12-01T11:07:01.572Z",
+    "phase": "Readiness",
+    "linux": {
+      "total": 1998581760,
+      "available": 1344249856,
+      "swapTotal": 1073741824,
+      "swapFree": 772403200
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1372454912,
+      "used": 626126848,
+      "swapTotal": 1073741824,
+      "swapFree": 769236992,
+      "swapUsed": 304504832,
+      "usage": 31.328558107124927
+    }
+  },
+  {
+    "timestamp": "2026-12-01T11:07:01.898Z",
+    "phase": "Baseline",
+    "linux": {
+      "total": 1998581760,
+      "available": 1340284928,
+      "swapTotal": 1073741824,
+      "swapFree": 772554752
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1372454912,
+      "used": 626126848,
+      "swapTotal": 1073741824,
+      "swapFree": 769236992,
+      "swapUsed": 304504832,
+      "usage": 31.328558107124927
+    }
+  },
+  {
+    "baselineUsage": 31.328558107124927,
+    "totalMemoryMiB": 1905.99609375,
+    "availableMemoryMiB": 1278.1953125,
+    "allocationMiB": 400,
+    "targetUsage": 46.32855810712493,
+    "estimatedUsage": 52.314959984424156,
+    "holdDurationSeconds": 90
+  },
+  {
+    "timestamp": "2026-12-01T11:07:02.331Z",
+    "phase": "Under workload",
+    "linux": {
+      "total": 1998581760,
+      "available": 1326665728,
+      "swapTotal": 1073741824,
+      "swapFree": 772730880
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1372454912,
+      "used": 626126848,
+      "swapTotal": 1073741824,
+      "swapFree": 769236992,
+      "swapUsed": 304504832,
+      "usage": 31.328558107124927
+    }
+  },
+  {
+    "timestamp": "2026-12-01T11:07:30.373Z",
+    "phase": "Under workload",
+    "linux": {
+      "total": 1998581760,
+      "available": 1138892800,
+      "swapTotal": 1073741824,
+      "swapFree": 774242304
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1146322944,
+      "used": 852258816,
+      "swapTotal": 1073741824,
+      "swapFree": 773652480,
+      "swapUsed": 300089344,
+      "usage": 42.6431799317532
+    }
+  },
+  {
+    "timestamp": "2026-12-01T11:07:59.080Z",
+    "phase": "Under workload",
+    "linux": {
+      "total": 1998581760,
+      "available": 1102921728,
+      "swapTotal": 1073741824,
+      "swapFree": 774361088
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1107742720,
+      "used": 890839040,
+      "swapTotal": 1073741824,
+      "swapFree": 774340608,
+      "swapUsed": 299401216,
+      "usage": 42.6431799317532
+    }
+  },
+  {
+    "timestamp": "2026-12-01T11:08:36.570Z",
+    "phase": "Under workload",
+    "linux": {
+      "total": 1998581760,
+      "available": 1063993344,
+      "swapTotal": 1073741824,
+      "swapFree": 777031680
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1070780416,
+      "used": 927801344,
+      "swapTotal": 1073741824,
+      "swapFree": 776667136,
+      "swapUsed": 297074688,
+      "usage": 45.83827763943968
+    }
+  },
+  {
+    "timestamp": "2026-12-01T11:09:50.868Z",
+    "phase": "Under workload",
+    "linux": {
+      "total": 1998581760,
+      "available": 1021923328,
+      "swapTotal": 1073741824,
+      "swapFree": 777117696
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1028628480,
+      "used": 969953280,
+      "swapTotal": 1073741824,
+      "swapFree": 777117696,
+      "swapUsed": 296624128,
+      "usage": 48.0623443696394
+    }
+  },
+  {
+    "timestamp": "2026-12-01T11:11:32.662Z",
+    "event": "Missing metric during recovery",
+    "query": "navia:ram_usage_percent"
+  },
+  {
+    "timestamp": "2026-12-01T11:11:37.672Z",
+    "event": "Missing metric during recovery",
+    "query": "navia:ram_usage_percent"
+  },
+  {
+    "timestamp": "2026-12-01T11:11:42.695Z",
+    "event": "Missing metric during recovery",
+    "query": "navia:ram_usage_percent"
+  },
+  {
+    "timestamp": "2026-12-01T11:11:49.463Z",
+    "phase": "Recovery",
+    "linux": {
+      "total": 1998581760,
+      "available": 1359024128,
+      "swapTotal": 1073741824,
+      "swapFree": 777338880
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1363300352,
+      "used": 635281408,
+      "swapTotal": 1073741824,
+      "swapFree": 777338880,
+      "swapUsed": 296402944,
+      "usage": 31.786610921536685
+    }
+  },
+  {
+    "timestamp": "2026-12-01T11:11:50.056Z",
+    "phase": "Final recovery",
+    "linux": {
+      "total": 1998581760,
+      "available": 1346830336,
+      "swapTotal": 1073741824,
+      "swapFree": 777338880
+    },
+    "prometheus": {
+      "total": 1998581760,
+      "available": 1363300352,
+      "used": 635281408,
+      "swapTotal": 1073741824,
+      "swapFree": 777338880,
+      "swapUsed": 296402944,
+      "usage": 31.786610921536685
+    }
+  }
+]

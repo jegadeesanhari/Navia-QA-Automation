@@ -1,0 +1,11 @@
+Stock instruments validated: 4
+Cryptocurrency instruments validated: 2
+Total instruments validated: 6
+Instrument symbol mapping: Passed
+Instrument name mapping: Passed
+Market price format: Passed
+Positive market price validation: Passed
+Percentage change format: Passed
+Stock category filtering: Passed
+Cryptocurrency category filtering: Passed
+Simulated stock price refresh: Passed

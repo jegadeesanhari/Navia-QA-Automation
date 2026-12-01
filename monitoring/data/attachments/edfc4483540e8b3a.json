@@ -1,0 +1,74 @@
+[
+  {
+    "metric": {
+      "cpu": "0",
+      "instance": "localhost:9100",
+      "job": "node",
+      "mode": "idle"
+    },
+    "value": [
+      1796122095.91,
+      "88.0666666666669"
+    ]
+  },
+  {
+    "metric": {
+      "cpu": "0",
+      "instance": "localhost:9100",
+      "job": "node",
+      "mode": "system"
+    },
+    "value": [
+      1796122095.91,
+      "0.7777777777777651"
+    ]
+  },
+  {
+    "metric": {
+      "cpu": "0",
+      "instance": "localhost:9100",
+      "job": "node",
+      "mode": "user"
+    },
+    "value": [
+      1796122095.91,
+      "9.577777777777657"
+    ]
+  },
+  {
+    "metric": {
+      "cpu": "1",
+      "instance": "localhost:9100",
+      "job": "node",
+      "mode": "idle"
+    },
+    "value": [
+      1796122095.91,
+      "87.33333333333373"
+    ]
+  },
+  {
+    "metric": {
+      "cpu": "1",
+      "instance": "localhost:9100",
+      "job": "node",
+      "mode": "system"
+    },
+    "value": [
+      1796122095.91,
+      "0.933333333333337"
+    ]
+  },
+  {
+    "metric": {
+      "cpu": "1",
+      "instance": "localhost:9100",
+      "job": "node",
+      "mode": "user"
+    },
+    "value": [
+      1796122095.91,
+      "9.555555555555454"
+    ]
+  }
+]

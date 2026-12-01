@@ -1,0 +1,119 @@
+[
+  {
+    "phase": "baseline",
+    "timestamp": 1796123140.613,
+    "values": [
+      7499277312,
+      202891264,
+      81673,
+      26791,
+      477.753,
+      104.702,
+      75.272
+    ],
+    "names": [
+      "read_bytes_total",
+      "written_bytes_total",
+      "reads_completed_total",
+      "writes_completed_total",
+      "read_time_seconds_total",
+      "write_time_seconds_total",
+      "io_time_seconds_total"
+    ],
+    "linuxDiskStat": "81678     6342 14647450   477875    26793    14268   396296   104706        0    75320   589884      464       17  4802832      468     3858     6833"
+  },
+  {
+    "workload": {
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": "64+0 records in\n64+0 records out\n67108864 bytes (67 MB, 64 MiB) copied, 0.0531898 s, 1.3 GB/s\n"
+    }
+  },
+  {
+    "workload": {
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": "64+0 records in\n64+0 records out\n67108864 bytes (67 MB, 64 MiB) copied, 0.015489 s, 4.5 GB/s\n"
+    }
+  },
+  {
+    "phase": "post-workload",
+    "timestamp": 1796123140.613,
+    "values": [
+      7499277312,
+      202891264,
+      81673,
+      26791,
+      477.753,
+      104.702,
+      75.272
+    ],
+    "names": [
+      "read_bytes_total",
+      "written_bytes_total",
+      "reads_completed_total",
+      "writes_completed_total",
+      "read_time_seconds_total",
+      "write_time_seconds_total",
+      "io_time_seconds_total"
+    ],
+    "linuxDiskStat": "81816     6399 14779226   477908    26929    14306   527744   104752        0    75368   589967      464       17  4802832      468     3864     6838"
+  },
+  {
+    "phase": "post-workload",
+    "timestamp": 1796123140.613,
+    "values": [
+      7499277312,
+      202891264,
+      81673,
+      26791,
+      477.753,
+      104.702,
+      75.272
+    ],
+    "names": [
+      "read_bytes_total",
+      "written_bytes_total",
+      "reads_completed_total",
+      "writes_completed_total",
+      "read_time_seconds_total",
+      "write_time_seconds_total",
+      "io_time_seconds_total"
+    ],
+    "linuxDiskStat": "81918     6412 15053362   480003    26967    14367   528648   109261        0    80228   598099      467       17  5058872      513     3874     8322"
+  },
+  {
+    "phase": "post-workload",
+    "timestamp": 1796123170.861,
+    "values": [
+      7818253312,
+      271282176,
+      81973,
+      27079,
+      480.978,
+      111.828,
+      81.2
+    ],
+    "names": [
+      "read_bytes_total",
+      "written_bytes_total",
+      "reads_completed_total",
+      "writes_completed_total",
+      "read_time_seconds_total",
+      "write_time_seconds_total",
+      "io_time_seconds_total"
+    ],
+    "linuxDiskStat": "81977     6418 15272154   480992    27089    14416   530128   111929        0    81356   601868      469       17  5058904      514     3884     8432"
+  },
+  {
+    "device": "sdd",
+    "seconds": 30.248000144958496,
+    "readBytesPerSecond": 10545358.320264503,
+    "writeBytesPerSecond": 2261006.0722113186,
+    "readIOPS": 9.918011060642026,
+    "writeIOPS": 9.521290618216346,
+    "readLatencyMs": 10.750000000000076,
+    "writeLatencyMs": 24.74305555555557,
+    "utilizationPercent": 19.597989855828637
+  }
+]

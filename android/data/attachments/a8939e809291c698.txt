@@ -1,0 +1,1 @@
+Validated 3 holdings, total portfolio value, aggregate P&L and return percentage within existing rounding tolerances.

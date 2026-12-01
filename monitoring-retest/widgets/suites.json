@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"04fe159e2b4887bd495dd76f1d378f7a","name":"memory.spec.ts","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}},{"uid":"3f813a82cd8e559e8dfd576af26860c0","name":"ramAlerts.spec.ts","statistic":{"failed":0,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":1}}]}
