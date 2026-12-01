@@ -1,6 +1,6 @@
 import { MonitoringReadiness } from "../utils/MonitoringReadiness";
 import * as allure from 'allure-js-commons';
-import {test, expect} from '@playwright/test';
+import { test, expect } from "../utils/guardedTest";
 import {PrometheusClient} from '../clients/PrometheusClient';
 
 test('S11 - Concurrent HTTP workload and recovery', async ({request}, info) => {

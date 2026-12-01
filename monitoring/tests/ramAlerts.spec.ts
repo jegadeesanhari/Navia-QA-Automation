@@ -1,6 +1,7 @@
 import { MonitoringReadiness } from "../utils/MonitoringReadiness";
 import * as allure from 'allure-js-commons';
-import {test,expect} from '@playwright/test';
+import {test,expect} from '../utils/guardedTest';
+import { WorkloadController } from '../utils/WorkloadController';
 import {PrometheusClient} from '../clients/PrometheusClient';
 import {AlertmanagerClient} from '../clients/AlertmanagerClient';
 import {NotificationClient} from '../clients/NotificationClient';
@@ -53,17 +54,18 @@ for(const s of cases) test(`S12 - RAM ${s.name} alert and recovery`,async({reque
       return { allocation };
     });
     const { workload } = await test.step('Start bounded memory workload', async () => {
-      const workload=MonitoringReadiness.memoryWorkload(allocation,480,360,s.name === "Critical").then(result=>({result,error:null}),error=>({result:null,error:String(error)}));
+      const workload=await WorkloadController.start("ram",s.target,allocation,Number(process.env.EXPECTED_CPU_CORES || 2));
       return { workload };
     });
     let fingerprint='', startsAt='';
     try {
       await test.step('Verify RAM reaches selected severity band', async () => {
-        await expect.poll(async()=>{const v=await ram('load'); return v!==null&&v>=s.min&&v<s.max;},{timeout:420000,intervals:[5000]}).toBe(true);
+        await expect.poll(async()=>{await workload.assertRunning(); const v=await ram('load'); return v!==null&&v>=s.min&&v<s.max;},{timeout:420000,intervals:[5000]}).toBe(true);
       });
       await test.step('Verify alert fires after sustained threshold breach', async () => {
         let previousActiveAt = "";
         await expect.poll(async () => {
+          await workload.assertRunning();
           const v = await ram("alert");
           if (v === null) return false;
           const alert = (await p.getAlerts()).find(x => x.labels.alertname === name);
@@ -85,20 +87,20 @@ for(const s of cases) test(`S12 - RAM ${s.name} alert and recovery`,async({reque
         }, {timeout: 390000, intervals: [5000]}).toBe(true);
       });
       await test.step('Verify Alertmanager receives correct severity', async () => {
-        await expect.poll(()=>a.isAlertActive(name),{timeout:30000,intervals:[3000]}).toBe(true);
+        await expect.poll(async()=>{await workload.assertRunning(); return a.isAlertActive(name);},{timeout:30000,intervals:[3000]}).toBe(true);
         const alert=await a.getAlertByName(name); expect(alert?.labels.severity).toBe(s.severity); startsAt=alert!.startsAt;
       });
       await test.step('Verify matching firing webhook notification', async () => {
-        await expect.poll(async()=>{const matches=await n.getMatchingNotifications(name,'firing',since); const match=matches.flatMap(x=>x.payload.alerts).find(x=>x.labels.alertname===name&&x.status==='firing'&&x.labels.severity===s.severity&&Date.parse(x.startsAt)===Date.parse(startsAt)); if(match){fingerprint=match.fingerprint;evidence.push({matches});} return Boolean(fingerprint);},{timeout:45000,intervals:[3000]}).toBe(true);
+        await expect.poll(async()=>{await workload.assertRunning(); const matches=await n.getMatchingNotifications(name,'firing',since); const match=matches.flatMap(x=>x.payload.alerts).find(x=>x.labels.alertname===name&&x.status==='firing'&&x.labels.severity===s.severity&&Date.parse(x.startsAt)===Date.parse(startsAt)); if(match){fingerprint=match.fingerprint;evidence.push({matches});} return Boolean(fingerprint);},{timeout:45000,intervals:[3000]}).toBe(true);
       });
     } finally {
       try {
-      await test.step('Wait for bounded workload and record execution result', async () => {
-        const result = await workload;
+      await test.step('Stop bounded workload and record execution result', async () => {
+        const result = await workload.stop();
         evidence.push(result);
         console.log("RAM workload result:", result);
         expect.soft(result.error).toBeNull();
-        expect.soft(result.result?.exitCode).toBe(0);
+        expect.soft(result.result?.exitCode, result.result?.stderr || "RAM workload failed").toBe(0);
         expect.soft(result.result?.stdout).toContain("Memory released");
       });
       } finally {

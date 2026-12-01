@@ -1,6 +1,6 @@
 import * as allure from 'allure-js-commons';
 
-import { test, expect } from "@playwright/test";
+import { test, expect } from "../utils/guardedTest";
 import { spawnSync } from "node:child_process";
 
 import { PrometheusClient } from "../clients/PrometheusClient";

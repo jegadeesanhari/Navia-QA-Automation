@@ -1,15 +1,16 @@
 import { MonitoringReadiness } from "../utils/MonitoringReadiness";
 import * as allure from 'allure-js-commons';
-import { test, expect } from "@playwright/test";
+import { test, expect } from "../utils/guardedTest";
 import { PrometheusClient } from "../clients/PrometheusClient";
 import { AlertmanagerClient } from "../clients/AlertmanagerClient";
 import { NotificationClient } from "../clients/NotificationClient";
-import { LinuxCommand } from "../utils/LinuxCommand";
+import { WorkloadController } from "../utils/WorkloadController";
 
 const scenarios = [
   {
     name: "Warning",
     load: 65,
+    target: 65,
     minimum: 60,
     maximum: 70,
     alertName: "CPUUsageWarning",
@@ -18,6 +19,7 @@ const scenarios = [
   {
     name: "High",
     load: 75,
+    target: 75,
     minimum: 70,
     maximum: 80,
     alertName: "CPUUsageHigh",
@@ -26,6 +28,7 @@ const scenarios = [
   {
     name: "Critical",
     load: 90,
+    target: 83,
     minimum: 80,
     maximum: 101,
     alertName: "CPUUsageCritical",
@@ -165,23 +168,8 @@ test.describe("Server CPU Alert Monitoring", () => {
         // Step 2: Start controlled workload
 
         const { workload } = await test.step('Start bounded CPU workload at selected severity', async () => {
-          const workload = LinuxCommand.run([
-            "stress-ng",
-            "--cpu",
-            String(cpuCount),
-            "--cpu-load",
-            String(scenario.load),
-            "--cpu-method",
-            "matrixprod",
-            "--timeout",
-            "480s",
-            "--metrics-brief",
-          ]).then(
-            (result) => ({ result, error: null }),
-            (error) => ({ result: null, error }),
-          );
-
-          console.log(`CPU workload started: ${scenario.load}%`);
+          const workload = await WorkloadController.start("cpu", scenario.target, scenario.load, cpuCount);
+          console.log(`Adaptive CPU workload started: target ${scenario.target}%`);
           return { workload };
         });
 
@@ -192,6 +180,7 @@ test.describe("Server CPU Alert Monitoring", () => {
             await expect
               .poll(
                 async () => {
+                  await workload.assertRunning();
                   const usage = await readCPU("Under workload");
 
                   return usage >= scenario.minimum && usage < scenario.maximum;
@@ -209,7 +198,7 @@ test.describe("Server CPU Alert Monitoring", () => {
 
           await test.step('Verify alert enters pending state', async () => {
             await expect
-              .poll(async () => readAlertState("pending"), {
+              .poll(async () => { await workload.assertRunning(); return readAlertState("pending"); }, {
                 message: "CPU alert should become pending",
                 timeout: 45000,
                 intervals: [5000],
@@ -246,6 +235,7 @@ test.describe("Server CPU Alert Monitoring", () => {
             let firingAlert: Awaited<ReturnType<PrometheusClient["getAlerts"]>>[number] | undefined;
 
             await expect.poll(async () => {
+              await workload.assertRunning();
               const usage = await readCPU("Waiting for firing");
               if (usage < scenario.minimum || usage >= scenario.maximum) return false;
               const alerts = await prometheus.getAlerts();
@@ -290,7 +280,7 @@ test.describe("Server CPU Alert Monitoring", () => {
 
           const { activeAlert } = await test.step('Verify Alertmanager receives active alert with correct severity', async () => {
             await expect
-              .poll(async () => alertmanager.isAlertActive(scenario.alertName), {
+              .poll(async () => { await workload.assertRunning(); return alertmanager.isAlertActive(scenario.alertName); }, {
                 timeout: 45000,
                 intervals: [5000],
               })
@@ -322,6 +312,7 @@ test.describe("Server CPU Alert Monitoring", () => {
             await expect
               .poll(
                 async () => {
+                  await workload.assertRunning();
                   const notifications =
                     await notificationClient.getMatchingNotifications(
                       scenario.alertName,
@@ -367,29 +358,21 @@ test.describe("Server CPU Alert Monitoring", () => {
             console.log("Firing notification received");
           });
         } finally {
-          // Always wait for bounded workload to finish
-
-          await test.step('Wait for bounded CPU workload and capture execution evidence', async () => {
-            const outcome = await workload;
-
-            if (outcome.error) {
-              throw outcome.error;
-            }
-
-            const result = outcome.result!;
-
-            await testInfo.attach("CPU workload execution", {
-              body: JSON.stringify(result, null, 2),
-              contentType: "application/json",
+          try {
+            await test.step('Stop CPU workload and capture execution evidence', async () => {
+              const outcome = await workload.stop();
+              await testInfo.attach("CPU workload execution", { body: JSON.stringify(outcome, null, 2), contentType: "application/json" });
+              console.log("CPU workload result:", outcome);
+              expect.soft(outcome.error, "CPU workload stop/execution error").toBeNull();
+              expect.soft(outcome.result?.exitCode, outcome.result?.stderr || "CPU workload failed").toBe(0);
+              expect.soft(outcome.result?.stdout).toContain("CPU workers released");
             });
-
-            expect(result.exitCode).toBe(0);
-
-            console.log("CPU workload completed");
-          });
+          } catch (error) { expect.soft(false, `CPU workload cleanup failed: ${String(error)}`).toBe(true); }
           await test.step("Restore idle CPU and clear alerts even after failure", async () => {
-            try { await MonitoringReadiness.waitForIdleCPU(prometheus); await MonitoringReadiness.waitForAlertsToClear(prometheus, alertmanager, "CPUUsage"); }
+            try { await MonitoringReadiness.waitForIdleCPU(prometheus); }
             catch (error) { expect.soft(false, `CPU cleanup failed: ${String(error)}`).toBe(true); }
+            try { await MonitoringReadiness.waitForAlertsToClear(prometheus, alertmanager, "CPUUsage"); }
+            catch (error) { expect.soft(false, `CPU alert cleanup failed: ${String(error)}`).toBe(true); }
           });
         }
 

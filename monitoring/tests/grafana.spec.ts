@@ -1,5 +1,6 @@
 import * as allure from 'allure-js-commons';
-import { test, expect, type TestInfo } from '@playwright/test';
+import { test, expect } from "../utils/guardedTest";
+import { type TestInfo } from "@playwright/test";
 import { readFileSync } from 'node:fs';
 import { GrafanaClient } from '../clients/GrafanaClient';
 

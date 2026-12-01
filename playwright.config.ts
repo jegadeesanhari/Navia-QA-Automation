@@ -6,6 +6,8 @@ dotenv.config();
 export default defineConfig({
     testDir: "./monitoring/tests",
 
+    globalSetup: "./monitoring/globalSetup.ts",
+
     fullyParallel: false,
 
     workers: 1,

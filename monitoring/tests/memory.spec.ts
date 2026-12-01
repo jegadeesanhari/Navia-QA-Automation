@@ -1,7 +1,7 @@
 
 import { MonitoringReadiness } from "../utils/MonitoringReadiness";
 import * as allure from "allure-js-commons";
-import { test, expect } from "@playwright/test";
+import { test, expect } from "../utils/guardedTest";
 import { PrometheusClient } from "../clients/PrometheusClient";
 import { LinuxCommand } from "../utils/LinuxCommand";
 
