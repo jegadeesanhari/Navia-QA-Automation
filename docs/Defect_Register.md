@@ -5,11 +5,11 @@
 | Field | Details |
 |---|---|
 | Project | Navia QA Automation Technical Assessment |
-| Document version | 1.0 |
+| Document version | 2.0 |
 | Prepared by | QA Automation Engineer |
-| Framework baseline | bd54f3d |
+| Framework baseline | 6514430 (original baseline: bd54f3d) |
 | Platforms | Android and Linux Server Monitoring |
-| Document status | In Progress |
+| Document status | Updated after final monitoring retest; Jenkins pending |
 
 ## 2. Purpose
 
@@ -26,7 +26,10 @@ Issues are classified based on observed behavior and supporting evidence. Failed
 | MON-001 | S09 | Incorrect process uptime metric | Major | Resolved |
 | MON-002 | S09 | Unexpected zombie process count | Major | Not Reproduced on Retest |
 | MON-003 | S12 | Memory workload execution timeout | Major | Mitigated |
-| MON-004 | S12 | Critical RAM utilization not sustained | Major | Open |
+| MON-004 | S12 | Critical RAM utilization not sustained | Major | Mitigated; repeatability risk |
+| MON-005 | Multiple | WSL interruption during regression | Major | Mitigated |
+| MON-006 | S05 | Memory workload execution timeout | Major | Intermittent; retest passed |
+| MON-007 | S12 High | Workload lifecycle / WSL command timeout | Major | Intermittent; retest passed |
 
 ## 4. Detailed Issue Reports
 
@@ -211,7 +214,7 @@ Memory allocation took longer than the original timeout allowance permitted. The
 
 **Retest Result:**
 
-The RAM High scenario passed after the changes. Full regression verification remains pending.
+The RAM High scenario passed after the changes. Subsequent consolidated executions used adaptive workloads; the latest full regression had a separate lifecycle failure (MON-007), followed by a successful targeted retest.
 
 **Evidence Locations:**
 - evidence/monitoring/S12-High-Post-Stabilization-Failure/
@@ -266,7 +269,7 @@ RAM utilization remains at or above 80% for at least 180 seconds. The RAMUsageCr
 
 **Actual Result:**
 
-The latest controlled execution used a fresh WSL session with zero initial swap usage and an experimental workload target of 83%.
+An earlier controlled execution used a fresh WSL session with zero initial swap usage and an experimental workload target of 83%.
 
 | Parameter | Observed Result |
 |---|---|
@@ -305,7 +308,7 @@ The precise root cause has not been conclusively established.
 
 Prometheus correctly reset the alert persistence timer when utilization fell below the configured threshold. A Prometheus application defect has not been established.
 
-The complete Critical alert lifecycle could not be reliably demonstrated in the available resource-constrained environment.
+The earlier executions did not reliably demonstrate the complete Critical alert lifecycle. The fourth full regression subsequently passed this scenario using the adaptive controller; repeatability remains a risk.
 
 **Actions Taken:**
 - Implemented bounded memory allocation.
@@ -328,7 +331,67 @@ The original alert threshold, persistence requirement and safety assertions must
 - evidence/monitoring/S12-Critical-Active-Holding-Failure/
 - evidence/monitoring/S12-Critical-Fresh-WSL-Failure/
 
-**Status:** Open
+**Latest verification (1 December 2026):** The consolidated targeted run still failed Critical persistence, but Full-Regression-04 passed RAM Critical with the original 80% threshold and 180-second persistence requirement. The adaptive controller retains bounded allocation and memory headroom checks. This demonstrates a successful execution, not permanent resolution.
+
+**Additional evidence:** `evidence/monitoring/Consolidated-Targeted-Regression/`, `evidence/monitoring/Full-Regression-04/`.
+
+**Status:** Mitigated; repeatability risk remains.
+
+---
+
+### MON-005 — WSL Interruption During Regression
+
+**Module:** Monitoring infrastructure | **Severity:** Major (proposed)
+
+**Classification:** Environmental infrastructure interruption
+
+**Expected:** The same WSL boot and all required monitoring services remain available throughout a regression.
+
+**Actual:** Earlier integrated runs lost WSL connectivity, causing downstream API failures, disk counter discontinuity and backend PID changes. The third regression interruption coincided with the Windows WSL package update on 1 December 2026. A later shutdown trigger was not established. No conclusive OOM evidence was found.
+
+**Actions:** Configured persistent systemd notification receiver, disabled AC sleep/hibernate for the assessment, added boot-ID and service/metric readiness guards, and bounded Linux command execution. Windows update timing remains outside the framework's control.
+
+**Retest:** Fourth full regression retained the same boot ID; no leftover workload processes or kernel OOM termination were observed in post-run checks. Restore normal host power settings after assessment.
+
+**Evidence:** `evidence/monitoring/Full-Regression-04/` and earlier regression diagnostics.
+
+**Status:** Mitigated; environmental recurrence remains possible.
+
+---
+
+### MON-006 — S05 Memory Workload Execution Timeout
+
+**Module:** RAM utilization | **Severity:** Major (proposed)
+
+**Classification:** Automation workload timing issue
+
+**Expected:** The workload increases RAM utilization by the required amount, completes its hold, exits successfully and releases memory.
+
+**Actual:** Earlier slow allocation caused polling timeout; the polling allowance was increased to 240 seconds. In Full-Regression-04 the workload returned exit code 124 and did not report `Memory released`, despite the utilization increase and subsequent recovery. The execution deadline and polling deadline are separate. Exact cause of slow allocation is unconfirmed.
+
+**Retest:** S05 passed in the final targeted retest without further code changes. No assertion was relaxed.
+
+**Evidence:** `evidence/monitoring/S05-Allocation-Timeout-Fix/`, `evidence/monitoring/Full-Regression-04/`, `evidence/monitoring/Final-Failed-Scenario-Retest/`.
+
+**Status:** Intermittent; retest passed. Investigate workload deadlines and host scheduling if reproduced.
+
+---
+
+### MON-007 — S12 High Workload Lifecycle Timeout
+
+**Module:** RAM alert monitoring | **Severity:** Major (proposed)
+
+**Classification:** Automation/infrastructure timing issue
+
+**Expected:** RAM High alert persists for 180 seconds in the 70% to below 80% band, fires, delivers notifications and resolves after successful workload termination.
+
+**Actual:** Full-Regression-04 recorded a WSL command exceeding its 25-second host deadline and an adaptive workload reporting maximum hold elapsed before the stop request. A temporary missing metric was also reported. RAM recovered after cleanup. The precise reason for command delay is unconfirmed; this does not establish a Prometheus defect.
+
+**Retest:** RAM High passed in the final targeted retest without further code changes. Thresholds, persistence and safety assertions were retained.
+
+**Evidence:** `evidence/monitoring/Full-Regression-04/`, `evidence/monitoring/Final-Failed-Scenario-Retest/`.
+
+**Status:** Intermittent; retest passed. Review command and workload lifecycle deadlines if reproduced.
 
 ## 5. Assessment Limitations
 
@@ -358,6 +421,16 @@ Assessment evaluator approval of this substitution has not been confirmed.
 
 ## 7. Final Review
 
-This register will be updated following the final integrated regression and Jenkins pipeline execution.
+| Execution | Total | Passed | Failed |
+|---|---:|---:|---:|
+| Android final regression | 11 | 9 | 2 |
+| Monitoring fourth full regression | 18 | 16 | 2 |
+| Monitoring final targeted retest | 2 | 2 | 0 |
+
+All 18 monitoring scenarios passed across the full regression and targeted retest; this is not a single 18/18 run. Android A12 was not executed. Android defects remain open. Jenkins execution is pending.
+
+Published report snapshots: https://jegadeesanhari.github.io/Navia-QA-Automation/ . Original evidence is retained locally and excluded from the source branch. Publication copies may contain credential redactions.
+
+The framework is frozen at the current baseline pending Jenkins integration. No further workload tuning was performed after the successful targeted retest.
 
 Severity classifications are proposed QA assessments and are subject to stakeholder review.
