@@ -1,0 +1,25 @@
+{
+  "testCase": "A11",
+  "symbol": "AAPL",
+  "quantity": 1,
+  "attemptedTaps": 3,
+  "initialCount": 16,
+  "finalCount": 18,
+  "maximumCount": 18,
+  "transactionIncrement": 2,
+  "matchingTransactionCount": 2,
+  "expectedDebit": "-191.32",
+  "actualDebit": "-382.64",
+  "transactions": [
+    {
+      "id": "transactions.row.ord-2",
+      "description": "Buy AAPL",
+      "amount": "−$191.32"
+    },
+    {
+      "id": "transactions.row.ord-1",
+      "description": "Buy AAPL",
+      "amount": "−$191.32"
+    }
+  ]
+}

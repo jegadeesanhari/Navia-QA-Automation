@@ -1,0 +1,3 @@
+Root: /dev/sdd ext4; Linux used=4718387200, Prometheus used=4718379008; df=1%, Prometheus=5.5231%
+Monitored mounts: /, /usr/lib/wsl/drivers, /tmp/.X11-unix, /init, /tmp, /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+S07 - Root filesystem capacity monitoring validated

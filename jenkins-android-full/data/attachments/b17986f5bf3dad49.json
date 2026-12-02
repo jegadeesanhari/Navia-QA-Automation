@@ -1,0 +1,62 @@
+[
+  {
+    "category": "Stocks",
+    "expectedSymbol": "AAPL",
+    "actualSymbol": "AAPL",
+    "expectedName": "Apple Inc.",
+    "actualName": "Apple Inc.",
+    "price": "$190.65",
+    "percentageChange": "+0.59%",
+    "status": "Passed"
+  },
+  {
+    "category": "Stocks",
+    "expectedSymbol": "MSFT",
+    "actualSymbol": "MSFT",
+    "expectedName": "Microsoft Corp.",
+    "actualName": "Microsoft Corp.",
+    "price": "$419.09",
+    "percentageChange": "+0.64%",
+    "status": "Passed"
+  },
+  {
+    "category": "Stocks",
+    "expectedSymbol": "NVDA",
+    "actualSymbol": "NVDA",
+    "expectedName": "NVIDIA Corp.",
+    "actualName": "NVIDIA Corp.",
+    "price": "$878.60",
+    "percentageChange": "+0.06%",
+    "status": "Passed"
+  },
+  {
+    "category": "Stocks",
+    "expectedSymbol": "TSLA",
+    "actualSymbol": "TSLA",
+    "expectedName": "Tesla Inc.",
+    "actualName": "Tesla Inc.",
+    "price": "$234.83",
+    "percentageChange": "−3.14%",
+    "status": "Passed"
+  },
+  {
+    "category": "Crypto",
+    "expectedSymbol": "BTC",
+    "actualSymbol": "BTC",
+    "expectedName": "Bitcoin",
+    "actualName": "Bitcoin",
+    "price": "$60,555.63",
+    "percentageChange": "−5.68%",
+    "status": "Passed"
+  },
+  {
+    "category": "Crypto",
+    "expectedSymbol": "ETH",
+    "actualSymbol": "ETH",
+    "expectedName": "Ethereum",
+    "actualName": "Ethereum",
+    "price": "$3,034.65",
+    "percentageChange": "−2.03%",
+    "status": "Passed"
+  }
+]

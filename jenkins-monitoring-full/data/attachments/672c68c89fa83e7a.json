@@ -1,0 +1,96 @@
+[
+  {
+    "phase": "baseline",
+    "timestamp": 1796162635.616,
+    "values": [
+      1973838848,
+      66449408,
+      13827,
+      7212,
+      32.425,
+      84.788,
+      18.72
+    ],
+    "names": [
+      "read_bytes_total",
+      "written_bytes_total",
+      "reads_completed_total",
+      "writes_completed_total",
+      "read_time_seconds_total",
+      "write_time_seconds_total",
+      "io_time_seconds_total"
+    ],
+    "linuxDiskStat": "13856     2751  3857586    32463     7224     5297   130112    84801        0    18744   120122      164       16  2320664     1138     1215     1718"
+  },
+  {
+    "workload": {
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": "64+0 records in\n64+0 records out\n67108864 bytes (67 MB, 64 MiB) copied, 0.0811144 s, 829 MB/s\n"
+    }
+  },
+  {
+    "workload": {
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": "64+0 records in\n64+0 records out\n67108864 bytes (67 MB, 64 MiB) copied, 0.0249897 s, 2.8 GB/s\n"
+    }
+  },
+  {
+    "phase": "post-workload",
+    "timestamp": 1796162635.616,
+    "values": [
+      1973838848,
+      66449408,
+      13827,
+      7212,
+      32.425,
+      84.788,
+      18.72
+    ],
+    "names": [
+      "read_bytes_total",
+      "written_bytes_total",
+      "reads_completed_total",
+      "writes_completed_total",
+      "read_time_seconds_total",
+      "write_time_seconds_total",
+      "io_time_seconds_total"
+    ],
+    "linuxDiskStat": "14004     2778  3990274    32518     7355     5319   261384    84880        0    18832   120257      164       16  2320664     1138     1217     1720"
+  },
+  {
+    "phase": "post-workload",
+    "timestamp": 1796162650.616,
+    "values": [
+      2043020288,
+      133894144,
+      14004,
+      7369,
+      32.518,
+      84.909,
+      18.832
+    ],
+    "names": [
+      "read_bytes_total",
+      "written_bytes_total",
+      "reads_completed_total",
+      "writes_completed_total",
+      "read_time_seconds_total",
+      "write_time_seconds_total",
+      "io_time_seconds_total"
+    ],
+    "linuxDiskStat": "14004     2778  3990274    32518     7380     5338   261800    84932        0    18836   120316      172       16  2471728     1142     1219     1723"
+  },
+  {
+    "device": "sdd",
+    "seconds": 15,
+    "readBytesPerSecond": 4612096,
+    "writeBytesPerSecond": 4496315.733333333,
+    "readIOPS": 11.8,
+    "writeIOPS": 10.466666666666667,
+    "readLatencyMs": 0.5254237288135792,
+    "writeLatencyMs": 0.7707006369427345,
+    "utilizationPercent": 0.7466666666666791
+  }
+]

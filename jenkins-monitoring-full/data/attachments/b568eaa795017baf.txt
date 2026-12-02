@@ -1,0 +1,117 @@
+Baseline: 6.04%
+Baseline and alert preconditions validated
+CPUUsageCritical: Configured persistence = 180s
+Adaptive CPU workload started: target 83%
+Under workload: 6.04%
+Under workload: 6.04%
+Under workload: 6.04%
+Under workload: 22.38%
+Under workload: 22.38%
+Under workload: 50.74%
+Under workload: 50.74%
+Under workload: 50.74%
+Under workload: 79.40%
+Under workload: 79.40%
+Under workload: 79.40%
+Under workload: 90.23%
+CPUUsageCritical: Pending
+Alert activated at: 2026-12-01T21:59:58.713931504Z
+Waiting for firing: 90.23%
+CPUUsageCritical: Pending for 2.59 seconds
+Waiting for firing: 90.23%
+CPUUsageCritical: Pending for 7.89 seconds
+Waiting for firing: 90.23%
+CPUUsageCritical: Pending for 13.39 seconds
+Waiting for firing: 90.14%
+CPUUsageCritical: Pending for 18.74 seconds
+Waiting for firing: 90.14%
+CPUUsageCritical: Pending for 25.41 seconds
+Waiting for firing: 86.47%
+CPUUsageCritical: Pending for 30.78 seconds
+Waiting for firing: 86.47%
+CPUUsageCritical: Pending for 36.10 seconds
+Waiting for firing: 86.47%
+CPUUsageCritical: Pending for 41.44 seconds
+Waiting for firing: 83.94%
+CPUUsageCritical: Pending for 46.74 seconds
+Waiting for firing: 83.94%
+CPUUsageCritical: Pending for 52.05 seconds
+Waiting for firing: 83.94%
+CPUUsageCritical: Pending for 58.57 seconds
+Waiting for firing: 83.16%
+CPUUsageCritical: Pending for 65.85 seconds
+Waiting for firing: 83.16%
+CPUUsageCritical: Pending for 71.14 seconds
+Waiting for firing: 85.01%
+CPUUsageCritical: Pending for 77.13 seconds
+Waiting for firing: 85.01%
+CPUUsageCritical: Pending for 82.47 seconds
+Waiting for firing: 85.01%
+CPUUsageCritical: Pending for 87.88 seconds
+Waiting for firing: 84.80%
+CPUUsageCritical: Pending for 93.27 seconds
+Waiting for firing: 84.80%
+CPUUsageCritical: Pending for 99.55 seconds
+Waiting for firing: 84.90%
+CPUUsageCritical: Pending for 105.57 seconds
+Waiting for firing: 84.90%
+CPUUsageCritical: Pending for 111.15 seconds
+Waiting for firing: 84.90%
+CPUUsageCritical: Pending for 116.48 seconds
+Waiting for firing: 85.14%
+CPUUsageCritical: Pending for 121.90 seconds
+Waiting for firing: 85.14%
+CPUUsageCritical: Pending for 127.17 seconds
+Waiting for firing: 85.14%
+CPUUsageCritical: Pending for 132.72 seconds
+Waiting for firing: 84.70%
+CPUUsageCritical: Pending for 138.15 seconds
+Waiting for firing: 84.70%
+CPUUsageCritical: Pending for 143.44 seconds
+Waiting for firing: 84.70%
+CPUUsageCritical: Pending for 148.74 seconds
+Waiting for firing: 83.04%
+CPUUsageCritical: Pending for 154.00 seconds
+Waiting for firing: 83.04%
+CPUUsageCritical: Pending for 159.27 seconds
+Waiting for firing: 81.54%
+CPUUsageCritical: Pending for 164.54 seconds
+Waiting for firing: 81.54%
+CPUUsageCritical: Pending for 169.84 seconds
+Waiting for firing: 81.54%
+CPUUsageCritical: Pending for 175.26 seconds
+Waiting for firing: 80.68%
+CPUUsageCritical: Firing
+Alert persistence duration: 180.50 seconds
+Alertmanager severity: critical
+Firing notification received
+CPU workload result: {
+  result: {
+    exitCode: 0,
+    stdout: 'Adaptive cpu started, target=83%, initial=90, allocated=0 MiB\n' +
+      'Metric=6.04% target=83% duty=90% allocated=0 MiB available=1129.7 MiB\n' +
+      'Metric=22.38% target=83% duty=90% allocated=0 MiB available=1138.6 MiB\n' +
+      'Metric=50.74% target=83% duty=90% allocated=0 MiB available=1140.0 MiB\n' +
+      'Metric=79.40% target=83% duty=90% allocated=0 MiB available=1138.3 MiB\n' +
+      'Metric=90.23% target=83% duty=90% allocated=0 MiB available=1152.0 MiB\n' +
+      'Metric=90.14% target=83% duty=85% allocated=0 MiB available=1149.7 MiB\n' +
+      'Metric=86.47% target=83% duty=85% allocated=0 MiB available=1138.4 MiB\n' +
+      'Metric=83.94% target=83% duty=85% allocated=0 MiB available=1135.4 MiB\n' +
+      'Metric=83.16% target=83% duty=85% allocated=0 MiB available=1135.5 MiB\n' +
+      'Metric=85.01% target=83% duty=85% allocated=0 MiB available=1145.0 MiB\n' +
+      'Metric=84.80% target=83% duty=85% allocated=0 MiB available=1137.2 MiB\n' +
+      'Metric=84.90% target=83% duty=85% allocated=0 MiB available=1139.5 MiB\n' +
+      'Metric=85.14% target=83% duty=85% allocated=0 MiB available=1134.6 MiB\n' +
+      'Metric=84.70% target=83% duty=80% allocated=0 MiB available=1138.3 MiB\n' +
+      'Metric=83.04% target=83% duty=80% allocated=0 MiB available=1127.9 MiB\n' +
+      'Metric=81.54% target=83% duty=80% allocated=0 MiB available=1139.5 MiB\n' +
+      'Metric=80.68% target=83% duty=80% allocated=0 MiB available=1131.9 MiB\n' +
+      'CPU workers released\n',
+    stderr: ''
+  },
+  error: null
+}
+Recovery: 4.29%
+CPU recovered and alert cleared
+Resolved notification received
+S04 - Critical alert lifecycle validated

@@ -1,0 +1,24 @@
+Health check: {
+  status: 'healthy',
+  reason: 'Backend probe successful',
+  checkedAt: '2026-12-01T21:39:13.320Z',
+  value: 1,
+  ageSeconds: 7.648000001907349
+}
+S01: Backend failure detected
+Health check: {
+  status: 'unhealthy',
+  reason: 'Backend probe unsuccessful',
+  checkedAt: '2026-12-01T21:39:24.518Z'
+}
+S14: Critical alert firing
+S14: Firing notification received
+S01: Backend recovered
+S14: Resolved notification received
+Health check: {
+  status: 'healthy',
+  reason: 'Backend probe successful',
+  checkedAt: '2026-12-01T21:42:15.289Z',
+  value: 1,
+  ageSeconds: 9.615000009536743
+}

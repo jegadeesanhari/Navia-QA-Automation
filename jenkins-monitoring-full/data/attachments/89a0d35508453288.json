@@ -1,0 +1,2200 @@
+[
+  {
+    "panel": "Backend status",
+    "expr": "probe_success{job=\"navia-backend\"}",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {
+          "__name__": "probe_success",
+          "instance": "http://127.0.0.1:8000/health",
+          "job": "navia-backend"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Host CPU",
+    "expr": "navia:cpu_usage_percent",
+    "unit": "percent",
+    "live": [
+      {
+        "metric": {
+          "__name__": "navia:cpu_usage_percent",
+          "instance": "localhost:9100"
+        },
+        "value": [
+          1796162665,
+          "5.244444444444484"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 293,
+        "first": [
+          1796141065,
+          "5.122222222222872"
+        ],
+        "last": [
+          1796162665,
+          "5.244444444444484"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Host RAM",
+    "expr": "navia:ram_usage_percent",
+    "unit": "percent",
+    "live": [
+      {
+        "metric": {
+          "__name__": "navia:ram_usage_percent",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "39.01421295869327"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "34.16336192320698"
+        ],
+        "last": [
+          1796162665,
+          "39.01421295869327"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Root filesystem",
+    "expr": "navia:filesystem_usage_percent",
+    "unit": "percent",
+    "live": [
+      {
+        "metric": {
+          "__name__": "navia:filesystem_usage_percent",
+          "device": "/dev/sdd",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/"
+        },
+        "value": [
+          1796162665,
+          "5.523140258802883"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "5.520698801466084"
+        ],
+        "last": [
+          1796162665,
+          "5.523140258802883"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Host CPU trend",
+    "expr": "navia:cpu_usage_percent",
+    "unit": "percent",
+    "live": [
+      {
+        "metric": {
+          "__name__": "navia:cpu_usage_percent",
+          "instance": "localhost:9100"
+        },
+        "value": [
+          1796162665,
+          "5.244444444444484"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 293,
+        "first": [
+          1796141065,
+          "5.122222222222872"
+        ],
+        "last": [
+          1796162665,
+          "5.244444444444484"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Per-core CPU",
+    "expr": "100 * (1-rate(node_cpu_seconds_total{job=\"node\",mode=\"idle\"}[1m]))",
+    "unit": "percent",
+    "live": [
+      {
+        "metric": {
+          "cpu": "0",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mode": "idle"
+        },
+        "value": [
+          1796162665,
+          "4.3777777777778475"
+        ]
+      },
+      {
+        "metric": {
+          "cpu": "1",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mode": "idle"
+        },
+        "value": [
+          1796162665,
+          "6.111111111111123"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "5.177777777781667"
+        ],
+        "last": [
+          1796162665,
+          "4.3777777777778475"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "5.066666666664088"
+        ],
+        "last": [
+          1796162665,
+          "6.111111111111123"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "CPU modes per core",
+    "expr": "100 * rate(node_cpu_seconds_total{job=\"node\",mode=~\"user|system|idle\"}[1m])",
+    "unit": "percent",
+    "live": [
+      {
+        "metric": {
+          "cpu": "0",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mode": "idle"
+        },
+        "value": [
+          1796162665,
+          "95.62222222222215"
+        ]
+      },
+      {
+        "metric": {
+          "cpu": "0",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mode": "system"
+        },
+        "value": [
+          1796162665,
+          "1.8000000000000047"
+        ]
+      },
+      {
+        "metric": {
+          "cpu": "0",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mode": "user"
+        },
+        "value": [
+          1796162665,
+          "1.5111111111112523"
+        ]
+      },
+      {
+        "metric": {
+          "cpu": "1",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mode": "idle"
+        },
+        "value": [
+          1796162665,
+          "93.88888888888887"
+        ]
+      },
+      {
+        "metric": {
+          "cpu": "1",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mode": "system"
+        },
+        "value": [
+          1796162665,
+          "1.9999999999999967"
+        ]
+      },
+      {
+        "metric": {
+          "cpu": "1",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mode": "user"
+        },
+        "value": [
+          1796162665,
+          "2.4222222222222927"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "94.82222222221833"
+        ],
+        "last": [
+          1796162665,
+          "95.62222222222215"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0.7555555555554999"
+        ],
+        "last": [
+          1796162665,
+          "1.8000000000000047"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0.7111111111109696"
+        ],
+        "last": [
+          1796162665,
+          "1.5111111111112523"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "94.93333333333591"
+        ],
+        "last": [
+          1796162665,
+          "93.88888888888887"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0.8888888888888382"
+        ],
+        "last": [
+          1796162665,
+          "1.9999999999999967"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0.7333333333331715"
+        ],
+        "last": [
+          1796162665,
+          "2.4222222222222927"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Load averages",
+    "expr": "node_load1{job=\"node\"}",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {
+          "__name__": "node_load1",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0.94"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "0.17"
+        ],
+        "last": [
+          1796162665,
+          "0.94"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Load averages",
+    "expr": "node_load5{job=\"node\"}",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {
+          "__name__": "node_load5",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "1.39"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "0.63"
+        ],
+        "last": [
+          1796162665,
+          "1.39"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Load averages",
+    "expr": "node_load15{job=\"node\"}",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {
+          "__name__": "node_load15",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "1.08"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "1.18"
+        ],
+        "last": [
+          1796162665,
+          "1.08"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Logical CPU count",
+    "expr": "count(node_cpu_seconds_total{job=\"node\",mode=\"idle\"})",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {},
+        "value": [
+          1796162665,
+          "2"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "2"
+        ],
+        "last": [
+          1796162665,
+          "2"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Host memory",
+    "expr": "node_memory_MemTotal_bytes{job=\"node\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "__name__": "node_memory_MemTotal_bytes",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "1998581760"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "1998581760"
+        ],
+        "last": [
+          1796162665,
+          "1998581760"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Host memory",
+    "expr": "node_memory_MemAvailable_bytes{job=\"node\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "__name__": "node_memory_MemAvailable_bytes",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "1218850816"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "1315799040"
+        ],
+        "last": [
+          1796162665,
+          "1218850816"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Host memory",
+    "expr": "node_memory_MemTotal_bytes{job=\"node\"} - node_memory_MemAvailable_bytes{job=\"node\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "779730944"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "682782720"
+        ],
+        "last": [
+          1796162665,
+          "779730944"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Swap memory",
+    "expr": "node_memory_SwapTotal_bytes{job=\"node\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "__name__": "node_memory_SwapTotal_bytes",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "1073741824"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "1073741824"
+        ],
+        "last": [
+          1796162665,
+          "1073741824"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Swap memory",
+    "expr": "node_memory_SwapTotal_bytes{job=\"node\"} - node_memory_SwapFree_bytes{job=\"node\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "421888"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "270061568"
+        ],
+        "last": [
+          1796162665,
+          "421888"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Backend memory",
+    "expr": "namedprocess_namegroup_memory_bytes{job=\"process\",groupname=\"navia-backend\",memtype=~\"resident|virtual\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "__name__": "namedprocess_namegroup_memory_bytes",
+          "groupname": "navia-backend",
+          "instance": "localhost:9256",
+          "job": "process",
+          "memtype": "resident"
+        },
+        "value": [
+          1796162665,
+          "20480000"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "namedprocess_namegroup_memory_bytes",
+          "groupname": "navia-backend",
+          "instance": "localhost:9256",
+          "job": "process",
+          "memtype": "virtual"
+        },
+        "value": [
+          1796162665,
+          "400355328"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "21516288"
+        ],
+        "last": [
+          1796162665,
+          "20480000"
+        ]
+      },
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "602939392"
+        ],
+        "last": [
+          1796162665,
+          "400355328"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Filesystem capacity per mount",
+    "expr": "node_filesystem_size_bytes{job=\"node\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "/dev/sdd",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/"
+        },
+        "value": [
+          1796162665,
+          "1081101176832"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "drivers",
+          "fstype": "9p",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/usr/lib/wsl/drivers"
+        },
+        "value": [
+          1796162665,
+          "255380197376"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "none",
+          "fstype": "tmpfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/tmp/.X11-unix"
+        },
+        "value": [
+          1796162665,
+          "999288832"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "rootfs",
+          "fstype": "rootfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/init"
+        },
+        "value": [
+          1796162665,
+          "994045952"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "tmpfs",
+          "fstype": "tmpfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/tmp"
+        },
+        "value": [
+          1796162665,
+          "999292928"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "/dev/sdb",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"
+        },
+        "value": [
+          1796162665,
+          "101527552"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "101527552"
+        ],
+        "last": [
+          1796162665,
+          "101527552"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "1081101176832"
+        ],
+        "last": [
+          1796162665,
+          "1081101176832"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "255380197376"
+        ],
+        "last": [
+          1796162665,
+          "255380197376"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "999288832"
+        ],
+        "last": [
+          1796162665,
+          "999288832"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "994045952"
+        ],
+        "last": [
+          1796162665,
+          "994045952"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "999292928"
+        ],
+        "last": [
+          1796162665,
+          "999292928"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Filesystem capacity per mount",
+    "expr": "node_filesystem_avail_bytes{job=\"node\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "__name__": "node_filesystem_avail_bytes",
+          "device": "/dev/sdd",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/"
+        },
+        "value": [
+          1796162665,
+          "1021390442496"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_avail_bytes",
+          "device": "drivers",
+          "fstype": "9p",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/usr/lib/wsl/drivers"
+        },
+        "value": [
+          1796162665,
+          "85104164864"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_avail_bytes",
+          "device": "none",
+          "fstype": "tmpfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/tmp/.X11-unix"
+        },
+        "value": [
+          1796162665,
+          "999251968"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_avail_bytes",
+          "device": "rootfs",
+          "fstype": "rootfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/init"
+        },
+        "value": [
+          1796162665,
+          "990552064"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_avail_bytes",
+          "device": "tmpfs",
+          "fstype": "tmpfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/tmp"
+        },
+        "value": [
+          1796162665,
+          "999292928"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_avail_bytes",
+          "device": "/dev/sdb",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "1021416837120"
+        ],
+        "last": [
+          1796162665,
+          "1021390442496"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "79995727872"
+        ],
+        "last": [
+          1796162665,
+          "85104164864"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "999215104"
+        ],
+        "last": [
+          1796162665,
+          "999251968"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "990552064"
+        ],
+        "last": [
+          1796162665,
+          "990552064"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "999292928"
+        ],
+        "last": [
+          1796162665,
+          "999292928"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Filesystem capacity per mount",
+    "expr": "node_filesystem_size_bytes{job=\"node\"} - node_filesystem_free_bytes{job=\"node\"}",
+    "unit": "bytes",
+    "live": [
+      {
+        "metric": {
+          "device": "/dev/sdd",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/"
+        },
+        "value": [
+          1796162665,
+          "4718379008"
+        ]
+      },
+      {
+        "metric": {
+          "device": "drivers",
+          "fstype": "9p",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/usr/lib/wsl/drivers"
+        },
+        "value": [
+          1796162665,
+          "170276032512"
+        ]
+      },
+      {
+        "metric": {
+          "device": "none",
+          "fstype": "tmpfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/tmp/.X11-unix"
+        },
+        "value": [
+          1796162665,
+          "36864"
+        ]
+      },
+      {
+        "metric": {
+          "device": "rootfs",
+          "fstype": "rootfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/init"
+        },
+        "value": [
+          1796162665,
+          "3493888"
+        ]
+      },
+      {
+        "metric": {
+          "device": "tmpfs",
+          "fstype": "tmpfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/tmp"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "/dev/sdb",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"
+        },
+        "value": [
+          1796162665,
+          "101527552"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "101527552"
+        ],
+        "last": [
+          1796162665,
+          "101527552"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "4691984384"
+        ],
+        "last": [
+          1796162665,
+          "4718379008"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "175384469504"
+        ],
+        "last": [
+          1796162665,
+          "170276032512"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "73728"
+        ],
+        "last": [
+          1796162665,
+          "36864"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "3493888"
+        ],
+        "last": [
+          1796162665,
+          "3493888"
+        ]
+      },
+      {
+        "count": 295,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Disk throughput",
+    "expr": "rate(node_disk_read_bytes_total{job=\"node\"}[1m])",
+    "unit": "Bps",
+    "live": [
+      {
+        "metric": {
+          "device": "sda",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdb",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdc",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdd",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "1537365.3333333333"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "1537365.3333333333"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Disk throughput",
+    "expr": "rate(node_disk_written_bytes_total{job=\"node\"}[1m])",
+    "unit": "Bps",
+    "live": [
+      {
+        "metric": {
+          "device": "sda",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdb",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdc",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdd",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "1516703.2888888887"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "18659.555555555555"
+        ],
+        "last": [
+          1796162665,
+          "1516703.2888888887"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Disk IOPS",
+    "expr": "rate(node_disk_reads_completed_total{job=\"node\"}[1m])",
+    "unit": "iops",
+    "live": [
+      {
+        "metric": {
+          "device": "sda",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdb",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdc",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdd",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "3.9333333333333327"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "3.9333333333333327"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Disk IOPS",
+    "expr": "rate(node_disk_writes_completed_total{job=\"node\"}[1m])",
+    "unit": "iops",
+    "live": [
+      {
+        "metric": {
+          "device": "sda",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdb",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdc",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "device": "sdd",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "6.044444444444443"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "2.1999999999999997"
+        ],
+        "last": [
+          1796162665,
+          "6.044444444444443"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Disk utilization",
+    "expr": "navia:disk_utilization_percent",
+    "unit": "percent",
+    "live": [
+      {
+        "metric": {
+          "__name__": "navia:disk_utilization_percent",
+          "device": "sda",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "navia:disk_utilization_percent",
+          "device": "sdb",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "navia:disk_utilization_percent",
+          "device": "sdc",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "navia:disk_utilization_percent",
+          "device": "sdd",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0.3288888888888882"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 293,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 293,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 293,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 293,
+        "first": [
+          1796141065,
+          "0.18666666666667373"
+        ],
+        "last": [
+          1796162665,
+          "0.3288888888888882"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Disk latency (active operations)",
+    "expr": "rate(node_disk_read_time_seconds_total{job=\"node\"}[1m]) / (rate(node_disk_reads_completed_total{job=\"node\"}[1m]) > 0)",
+    "unit": "s",
+    "live": [
+      {
+        "metric": {
+          "device": "sdd",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0.0005254237288135793"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 2,
+        "first": [
+          1796155345,
+          "0.00031481481481481513"
+        ],
+        "last": [
+          1796160625,
+          "0.000454545454545455"
+        ]
+      },
+      {
+        "count": 33,
+        "first": [
+          1796141485,
+          "0"
+        ],
+        "last": [
+          1796161525,
+          "0.0009999999999999974"
+        ]
+      },
+      {
+        "count": 52,
+        "first": [
+          1796141485,
+          "0.0009999999999763531"
+        ],
+        "last": [
+          1796162665,
+          "0.0005254237288135793"
+        ]
+      }
+    ],
+    "optional": true
+  },
+  {
+    "panel": "Disk latency (active operations)",
+    "expr": "rate(node_disk_write_time_seconds_total{job=\"node\"}[1m]) / (rate(node_disk_writes_completed_total{job=\"node\"}[1m]) > 0)",
+    "unit": "s",
+    "live": [
+      {
+        "metric": {
+          "device": "sdd",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "0.0017573529411765024"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 10,
+        "first": [
+          1796155345,
+          "0.0004285714285714286"
+        ],
+        "last": [
+          1796161765,
+          "0.009000000000000008"
+        ]
+      },
+      {
+        "count": 286,
+        "first": [
+          1796141065,
+          "0.0027171717171717725"
+        ],
+        "last": [
+          1796162665,
+          "0.0017573529411765024"
+        ]
+      }
+    ],
+    "optional": true
+  },
+  {
+    "panel": "Backend process count",
+    "expr": "namedprocess_namegroup_num_procs{job=\"process\",groupname=\"navia-backend\"}",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {
+          "__name__": "namedprocess_namegroup_num_procs",
+          "groupname": "navia-backend",
+          "instance": "localhost:9256",
+          "job": "process"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Backend CPU (one core = 100%)",
+    "expr": "100 * sum by(groupname)(rate(namedprocess_namegroup_cpu_seconds_total{job=\"process\",groupname=\"navia-backend\"}[1m]))",
+    "unit": "percent",
+    "live": [
+      {
+        "metric": {
+          "groupname": "navia-backend"
+        },
+        "value": [
+          1796162665,
+          "0.04444444444444448"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 285,
+        "first": [
+          1796141065,
+          "0.1333333333333305"
+        ],
+        "last": [
+          1796162665,
+          "0.04444444444444448"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Backend OS threads",
+    "expr": "namedprocess_namegroup_num_threads{job=\"process\",groupname=\"navia-backend\"}",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {
+          "__name__": "namedprocess_namegroup_num_threads",
+          "groupname": "navia-backend",
+          "instance": "localhost:9256",
+          "job": "process"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Backend uptime (wall-clock derived)",
+    "expr": "time() - namedprocess_namegroup_oldest_start_time_seconds{job=\"process\",groupname=\"navia-backend\"}",
+    "unit": "s",
+    "live": [
+      {
+        "metric": {
+          "groupname": "navia-backend",
+          "instance": "localhost:9256",
+          "job": "process"
+        },
+        "value": [
+          1796162665,
+          "1358"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "19278"
+        ],
+        "last": [
+          1796162665,
+          "1358"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "HTTP probe status",
+    "expr": "probe_success{job=\"navia-backend\"}",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {
+          "__name__": "probe_success",
+          "instance": "http://127.0.0.1:8000/health",
+          "job": "navia-backend"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "HTTP probe duration",
+    "expr": "probe_duration_seconds{job=\"navia-backend\"}",
+    "unit": "s",
+    "live": [
+      {
+        "metric": {
+          "__name__": "probe_duration_seconds",
+          "instance": "http://127.0.0.1:8000/health",
+          "job": "navia-backend"
+        },
+        "value": [
+          1796162665,
+          "0.006650498"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "0.047211297"
+        ],
+        "last": [
+          1796162665,
+          "0.006650498"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Exporter status",
+    "expr": "up",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "localhost:9100",
+          "job": "node"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "localhost:9256",
+          "job": "process"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "http://127.0.0.1:8000/health",
+          "job": "navia-backend"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "localhost:9093",
+          "job": "alertmanager"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "up",
+          "instance": "localhost:9115",
+          "job": "blackbox"
+        },
+        "value": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      },
+      {
+        "count": 297,
+        "first": [
+          1796141065,
+          "1"
+        ],
+        "last": [
+          1796162665,
+          "1"
+        ]
+      }
+    ],
+    "optional": false
+  },
+  {
+    "panel": "Active alert count by severity and state",
+    "expr": "sum by(severity,alertstate)(ALERTS) or vector(0)",
+    "unit": "none",
+    "live": [
+      {
+        "metric": {},
+        "value": [
+          1796162665,
+          "0"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "count": 361,
+        "first": [
+          1796141065,
+          "0"
+        ],
+        "last": [
+          1796162665,
+          "0"
+        ]
+      },
+      {
+        "count": 1,
+        "first": [
+          1796162605,
+          "1"
+        ],
+        "last": [
+          1796162605,
+          "1"
+        ]
+      },
+      {
+        "count": 1,
+        "first": [
+          1796162305,
+          "1"
+        ],
+        "last": [
+          1796162305,
+          "1"
+        ]
+      },
+      {
+        "count": 1,
+        "first": [
+          1796162005,
+          "1"
+        ],
+        "last": [
+          1796162005,
+          "1"
+        ]
+      },
+      {
+        "count": 8,
+        "first": [
+          1796142685,
+          "1"
+        ],
+        "last": [
+          1796162545,
+          "1"
+        ]
+      },
+      {
+        "count": 4,
+        "first": [
+          1796143585,
+          "1"
+        ],
+        "last": [
+          1796162245,
+          "1"
+        ]
+      },
+      {
+        "count": 11,
+        "first": [
+          1796141785,
+          "1"
+        ],
+        "last": [
+          1796161945,
+          "1"
+        ]
+      }
+    ],
+    "optional": false
+  }
+]

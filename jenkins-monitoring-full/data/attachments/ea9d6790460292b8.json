@@ -1,0 +1,9 @@
+{
+  "baselineUsage": 38.05486386506399,
+  "totalMemoryMiB": 1905.99609375,
+  "availableMemoryMiB": 1160.3671875,
+  "allocationMiB": 380,
+  "targetUsage": 53.05486386506399,
+  "estimatedUsage": 57.99194564849826,
+  "holdDurationSeconds": 90
+}

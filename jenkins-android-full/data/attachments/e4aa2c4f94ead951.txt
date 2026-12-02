@@ -1,0 +1,7 @@
+Test case: A11 - Prevent duplicate order submission
+Execution status: Failed
+Failure reason: expect(received).toBe(expected) // Object.is equality
+
+Expected: 1
+Received: 2
+Evidence file prefix: evidence/android/A11_-_Prevent_duplicate_order_submission_1796159490921

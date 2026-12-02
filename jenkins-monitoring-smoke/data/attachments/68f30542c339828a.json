@@ -1,0 +1,110 @@
+[
+  {
+    "linuxInventory": "Filesystem     Type     Size  Used Avail Use% Mounted on\nnone           overlay  953M     0  953M   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2\n/dev/sdb       ext4      97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2\nnone           tmpfs    953M  4.0K  953M   1% /mnt/wsl\ndrivers        9p       238G  163G   75G  69% /usr/lib/wsl/drivers\n/dev/sdd       ext4    1007G  4.4G  952G   1% /\nnone           tmpfs    953M   36K  953M   1% /mnt/wslg\nnone           overlay  953M     0  953M   0% /usr/lib/wsl/lib\nrootfs         rootfs   948M  3.4M  945M   1% /init\nnone           tmpfs    953M  532K  953M   1% /run\nnone           tmpfs    953M     0  953M   0% /run/lock\nnone           tmpfs    953M     0  953M   0% /run/shm\nnone           overlay  953M   80K  953M   1% /mnt/wslg/versions.txt\nnone           overlay  953M   80K  953M   1% /mnt/wslg/doc\nC:\\            9p       238G  163G   75G  69% /mnt/c\nD:\\            9p       330G  222G  108G  68% /mnt/d\nE:\\            9p       301G  113G  189G  38% /mnt/e\nF:\\            9p       301G  104G  198G  35% /mnt/f\nnone           tmpfs    1.0M     0  1.0M   0% /run/credentials/systemd-journald.service\ntmpfs          tmpfs    953M     0  953M   0% /tmp\nnone           tmpfs    1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service\nnone           tmpfs    1.0M     0  1.0M   0% /run/credentials/getty@tty1.service\ntmpfs          tmpfs    191M   12K  191M   1% /run/user/1000",
+    "monitoredMounts": [
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "/dev/sdd",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/"
+        },
+        "value": [
+          1796156665.208,
+          "1081101176832"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "drivers",
+          "fstype": "9p",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/usr/lib/wsl/drivers"
+        },
+        "value": [
+          1796156665.208,
+          "255380197376"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "none",
+          "fstype": "tmpfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/tmp/.X11-unix"
+        },
+        "value": [
+          1796156665.208,
+          "999292928"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "rootfs",
+          "fstype": "rootfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/init"
+        },
+        "value": [
+          1796156665.208,
+          "994050048"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "tmpfs",
+          "fstype": "tmpfs",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/tmp"
+        },
+        "value": [
+          1796156665.208,
+          "999292928"
+        ]
+      },
+      {
+        "metric": {
+          "__name__": "node_filesystem_size_bytes",
+          "device": "/dev/sdb",
+          "fstype": "ext4",
+          "instance": "localhost:9100",
+          "job": "node",
+          "mountpoint": "/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"
+        },
+        "value": [
+          1796156665.208,
+          "101527552"
+        ]
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T20:24:25.962Z",
+    "linux": {
+      "size": 1081101176832,
+      "used": 4718030848,
+      "available": 1021390790656,
+      "percent": 1
+    },
+    "prometheus": {
+      "pSize": 1081101176832,
+      "pFree": 1076383154176,
+      "pAvailable": 1021390798848,
+      "pUsed": 4718022656,
+      "reserved": 54992355328,
+      "pUsage": 5.523105402490813,
+      "calculatedUsage": 5.523107296855601
+    },
+    "dfUsage": 1
+  }
+]

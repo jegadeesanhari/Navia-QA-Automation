@@ -1,0 +1,1 @@
+[{"uid":"fa671a2ff7077e07","name":"A01 - Verify successful authentication","time":{"start":1796158364478,"stop":1796158424414,"duration":59936},"status":"passed","severity":"critical"},{"uid":"b060a8b17407e28d","name":"A02 - Validate invalid OTP authentication","time":{"start":1796158424415,"stop":1796158461047,"duration":36632},"status":"passed","severity":"critical"}]

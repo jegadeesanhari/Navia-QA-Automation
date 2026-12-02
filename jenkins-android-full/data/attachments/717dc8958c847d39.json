@@ -1,0 +1,11 @@
+{
+  "symbol": "TSLA",
+  "quantity": 8,
+  "averageCost": "$280.00",
+  "marketValue": "$1,935.84",
+  "costBasis": "2240.00",
+  "expectedPnl": "-304.16",
+  "actualPnl": "−$304.16",
+  "difference": 0,
+  "tolerance": 0.05
+}

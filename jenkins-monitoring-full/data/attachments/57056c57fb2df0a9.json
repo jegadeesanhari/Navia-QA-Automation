@@ -1,0 +1,680 @@
+[
+  {
+    "healthCheck": {
+      "status": "healthy",
+      "reason": "Backend probe successful",
+      "checkedAt": "2026-12-01T21:39:13.320Z",
+      "value": 1,
+      "ageSeconds": 7.648000001907349
+    },
+    "exitCode": 0
+  },
+  {
+    "action": "stop",
+    "result": {
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  },
+  {
+    "phase": "backend-unavailable",
+    "timestamp": "2026-12-01T21:39:24.274Z",
+    "probe": 0
+  },
+  {
+    "healthCheck": {
+      "status": "unhealthy",
+      "reason": "Backend probe unsuccessful",
+      "checkedAt": "2026-12-01T21:39:24.518Z"
+    },
+    "exitCode": 1
+  },
+  {
+    "alertRule": {
+      "state": "inactive",
+      "name": "BackendUnavailable",
+      "query": "probe_success{job=\"navia-backend\"} == 0",
+      "duration": 120,
+      "keepFiringFor": 0,
+      "labels": {
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "alerts": [],
+      "health": "ok",
+      "evaluationTime": 0.0003883,
+      "lastEvaluation": "2026-12-01T21:39:17.694860976Z",
+      "type": "alerting"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:39:34.885Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:39:40.073Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:39:45.092Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:39:50.107Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:39:55.126Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:00.148Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:05.169Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:10.187Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:15.213Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:20.227Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:25.242Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:30.263Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:35.276Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:40.297Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:45.312Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:50.337Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:40:55.361Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:41:00.381Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:41:05.404Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:41:10.423Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:41:15.600Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:41:20.624Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:41:25.639Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:41:30.656Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "phase": "alert-state",
+    "timestamp": "2026-12-01T21:41:35.675Z",
+    "alert": {
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "state": "firing",
+      "activeAt": "2026-12-01T21:39:32.694422726Z",
+      "value": "0e+00"
+    }
+  },
+  {
+    "alertmanager": {
+      "annotations": {
+        "description": "Backend HTTP probe has failed for two minutes.",
+        "summary": "Navia backend is unavailable"
+      },
+      "endsAt": "2026-12-01T21:45:32.694Z",
+      "fingerprint": "aa448a9afa1ba8e6",
+      "receivers": [
+        {
+          "name": "navia-webhook"
+        }
+      ],
+      "startsAt": "2026-12-01T21:41:32.694Z",
+      "status": {
+        "inhibitedBy": [],
+        "mutedBy": [],
+        "silencedBy": [],
+        "state": "active"
+      },
+      "updatedAt": "2026-12-01T21:41:33.457Z",
+      "generatorURL": "http://DESKTOP-JI9086A:9090/graph?g0.expr=probe_success%7Bjob%3D%22navia-backend%22%7D+%3D%3D+0&g0.tab=1",
+      "labels": {
+        "alertname": "BackendUnavailable",
+        "instance": "http://127.0.0.1:8000/health",
+        "job": "navia-backend",
+        "severity": "critical"
+      }
+    }
+  },
+  {
+    "firingNotifications": [
+      {
+        "received_at": "2026-12-01T21:41:45.197230+00:00",
+        "payload": {
+          "receiver": "navia-webhook",
+          "status": "firing",
+          "alerts": [
+            {
+              "status": "firing",
+              "labels": {
+                "alertname": "BackendUnavailable",
+                "instance": "http://127.0.0.1:8000/health",
+                "job": "navia-backend",
+                "severity": "critical"
+              },
+              "annotations": {
+                "description": "Backend HTTP probe has failed for two minutes.",
+                "summary": "Navia backend is unavailable"
+              },
+              "startsAt": "2026-12-01T21:41:32.694Z",
+              "endsAt": "0001-01-01T00:00:00Z",
+              "generatorURL": "http://DESKTOP-JI9086A:9090/graph?g0.expr=probe_success%7Bjob%3D%22navia-backend%22%7D+%3D%3D+0&g0.tab=1",
+              "fingerprint": "aa448a9afa1ba8e6"
+            }
+          ],
+          "groupLabels": {
+            "alertname": "BackendUnavailable",
+            "instance": "http://127.0.0.1:8000/health",
+            "severity": "critical"
+          },
+          "commonLabels": {
+            "alertname": "BackendUnavailable",
+            "instance": "http://127.0.0.1:8000/health",
+            "job": "navia-backend",
+            "severity": "critical"
+          },
+          "commonAnnotations": {
+            "description": "Backend HTTP probe has failed for two minutes.",
+            "summary": "Navia backend is unavailable"
+          },
+          "externalURL": "http://DESKTOP-JI9086A:9093",
+          "version": "4",
+          "groupKey": "{}:{alertname=\"BackendUnavailable\", instance=\"http://127.0.0.1:8000/health\", severity=\"critical\"}",
+          "truncatedAlerts": 0
+        }
+      }
+    ]
+  },
+  {
+    "action": "start",
+    "result": {
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  },
+  {
+    "phase": "backend-recovered",
+    "timestamp": "2026-12-01T21:41:54.505Z",
+    "probe": 1
+  },
+  {
+    "resolvedNotifications": [
+      {
+        "received_at": "2026-12-01T21:42:13.573260+00:00",
+        "payload": {
+          "receiver": "navia-webhook",
+          "status": "resolved",
+          "alerts": [
+            {
+              "status": "resolved",
+              "labels": {
+                "alertname": "BackendUnavailable",
+                "instance": "http://127.0.0.1:8000/health",
+                "job": "navia-backend",
+                "severity": "critical"
+              },
+              "annotations": {
+                "description": "Backend HTTP probe has failed for two minutes.",
+                "summary": "Navia backend is unavailable"
+              },
+              "startsAt": "2026-12-01T21:41:32.694Z",
+              "endsAt": "2026-12-01T21:42:02.694Z",
+              "generatorURL": "http://DESKTOP-JI9086A:9090/graph?g0.expr=probe_success%7Bjob%3D%22navia-backend%22%7D+%3D%3D+0&g0.tab=1",
+              "fingerprint": "aa448a9afa1ba8e6"
+            }
+          ],
+          "groupLabels": {
+            "alertname": "BackendUnavailable",
+            "instance": "http://127.0.0.1:8000/health",
+            "severity": "critical"
+          },
+          "commonLabels": {
+            "alertname": "BackendUnavailable",
+            "instance": "http://127.0.0.1:8000/health",
+            "job": "navia-backend",
+            "severity": "critical"
+          },
+          "commonAnnotations": {
+            "description": "Backend HTTP probe has failed for two minutes.",
+            "summary": "Navia backend is unavailable"
+          },
+          "externalURL": "http://DESKTOP-JI9086A:9093",
+          "version": "4",
+          "groupKey": "{}:{alertname=\"BackendUnavailable\", instance=\"http://127.0.0.1:8000/health\", severity=\"critical\"}",
+          "truncatedAlerts": 0
+        }
+      }
+    ]
+  },
+  {
+    "healthCheck": {
+      "status": "healthy",
+      "reason": "Backend probe successful",
+      "checkedAt": "2026-12-01T21:42:15.289Z",
+      "value": 1,
+      "ageSeconds": 9.615000009536743
+    },
+    "exitCode": 0
+  }
+]

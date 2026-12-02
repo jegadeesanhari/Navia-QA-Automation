@@ -1,0 +1,6 @@
+Successful authentication: Validated
+Protected dashboard access: Validated
+Authentication gate after relaunch: Validated
+Unauthenticated dashboard access: Prevented
+Re-authentication: Successful
+Session recovery: Validated

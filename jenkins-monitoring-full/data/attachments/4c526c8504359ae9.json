@@ -1,0 +1,128 @@
+[
+  {
+    "phase": "baseline",
+    "timestamp": "2026-12-01T21:42:19.217Z",
+    "cpu": 1.1106246572093506,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0024317
+  },
+  {
+    "phase": "load-2",
+    "timestamp": "2026-12-01T21:42:19.277Z",
+    "cpu": 1.1133484531803561,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0024317
+  },
+  {
+    "phase": "load-2",
+    "timestamp": "2026-12-01T21:42:29.446Z",
+    "cpu": 1.2451638724596432,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0040043
+  },
+  {
+    "phase": "load-2",
+    "timestamp": "2026-12-01T21:42:39.487Z",
+    "cpu": 0.3777777777777778,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0042308
+  },
+  {
+    "phase": "load-2",
+    "timestamp": "2026-12-01T21:42:49.529Z",
+    "cpu": 3.755555555555555,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0042308
+  },
+  {
+    "phase": "load-2",
+    "timestamp": "2026-12-01T21:42:59.587Z",
+    "cpu": 3.755555555555555,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0029055
+  },
+  {
+    "phase": "load-2",
+    "timestamp": "2026-12-01T21:43:09.627Z",
+    "cpu": 3.9999999999999996,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0023471
+  },
+  {
+    "concurrency": 2,
+    "count": 505,
+    "failures": 0,
+    "maxMs": 899,
+    "meanMs": 32.144554455445544
+  },
+  {
+    "phase": "load-8",
+    "timestamp": "2026-12-01T21:43:19.719Z",
+    "cpu": 3.911111111111112,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0023471
+  },
+  {
+    "phase": "load-8",
+    "timestamp": "2026-12-01T21:43:29.766Z",
+    "cpu": 3.911111111111111,
+    "threads": 1,
+    "probe": 1,
+    "duration": 1.4024096369999999
+  },
+  {
+    "phase": "load-8",
+    "timestamp": "2026-12-01T21:43:39.800Z",
+    "cpu": 1.0888888888888892,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0019713
+  },
+  {
+    "phase": "load-8",
+    "timestamp": "2026-12-01T21:43:49.837Z",
+    "cpu": 1.8443214896784663,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0019713
+  },
+  {
+    "phase": "load-8",
+    "timestamp": "2026-12-01T21:43:59.883Z",
+    "cpu": 1.8443214896784663,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0022094
+  },
+  {
+    "phase": "load-8",
+    "timestamp": "2026-12-01T21:44:09.909Z",
+    "cpu": 2.3777777777777778,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0016594
+  },
+  {
+    "concurrency": 8,
+    "count": 1874,
+    "failures": 0,
+    "maxMs": 2630,
+    "meanMs": 51.508537886873
+  },
+  {
+    "phase": "recovery",
+    "timestamp": "2026-12-01T21:44:19.950Z",
+    "cpu": 2.711111111111111,
+    "threads": 1,
+    "probe": 1,
+    "duration": 0.0016594
+  }
+]

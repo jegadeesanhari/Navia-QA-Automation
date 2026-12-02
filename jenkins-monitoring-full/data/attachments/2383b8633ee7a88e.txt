@@ -1,0 +1,22 @@
+Healthy metric {
+  status: 'healthy',
+  reason: 'Backend probe successful',
+  checkedAt: '2026-12-01T21:42:17.150Z',
+  value: 1,
+  ageSeconds: 0
+}
+Unhealthy metric {
+  status: 'unhealthy',
+  reason: 'Backend probe unsuccessful',
+  checkedAt: '2026-12-01T21:42:17.150Z'
+}
+Missing metric {
+  status: 'unhealthy',
+  reason: 'Missing or ambiguous probe metric',
+  checkedAt: '2026-12-01T21:42:17.150Z'
+}
+Stale metric {
+  status: 'unhealthy',
+  reason: 'Stale or invalid probe timestamp',
+  checkedAt: '2026-12-01T21:42:17.150Z'
+}

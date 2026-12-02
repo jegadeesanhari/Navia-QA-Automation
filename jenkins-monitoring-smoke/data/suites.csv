@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Validate process and thread metrics against independent Linux observations.","3885","S10 - Validate backend thread monitoring","","2026-12-02","passed","2026-12-02","","processThreads.spec.ts","",""
+"Validate monitored mount inventory and root filesystem capacity.","1743","S07 - Validate filesystem capacity monitoring","","2026-12-02","passed","2026-12-02","","filesystem.spec.ts","",""
+"Validate deployed dashboard and live and historical metrics through Grafana API.","5660","S13 - Grafana dashboard configuration and live historical metrics","","2026-12-02","passed","2026-12-02","","grafana.spec.ts","",""

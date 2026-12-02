@@ -1,0 +1,2 @@
+S09 CPU: {"phase":"cpu","id":1625,"initial":{"timestamp":"2026-12-01T22:07:12.859Z","linuxCPU":4,"user":2.7500000000000004,"system":1.87,"exporterCPU":4.620000000000001},"final":{"timestamp":"2026-12-01T22:07:44.301Z","linuxCPU":4,"user":2.7600000000000002,"system":1.87,"exporterCPU":4.630000000000001},"exporterDelta":0.009999999999999787,"linuxDelta":0,"difference":0.009999999999999787,"cpuPercent":0.04444444444444399}
+S09 Uptime: {"phase":"uptime","id":1625,"start":1796161307,"now":1796162865,"uptime":1558,"linuxElapsed":1557,"difference":1}

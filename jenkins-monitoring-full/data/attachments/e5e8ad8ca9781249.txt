@@ -1,0 +1,64 @@
+OS logical CPU count: 2
+OS CPU IDs: 0, 1
+Baseline readiness - CPU 0: 22.58%
+Baseline readiness - CPU 1: 22.07%
+Baseline readiness - CPU 0: 22.58%
+Baseline readiness - CPU 1: 22.07%
+Baseline readiness - CPU 0: 8.18%
+Baseline readiness - CPU 1: 9.20%
+Baseline - CPU 0: 8.18%
+Baseline - CPU 1: 9.20%
+Prometheus CPU count: 2
+CPU labels match Linux OS
+CPU user/system/idle modes validated
+node_load1: 0.68
+node_load15: 0.35
+node_load5: 0.69
+Core-specific workload started on CPU 0
+Under workload - CPU 0: 8.18%
+Under workload - CPU 1: 9.20%
+Under workload - CPU 0: 8.18%
+Under workload - CPU 1: 9.20%
+Under workload - CPU 0: 8.18%
+Under workload - CPU 1: 9.20%
+Under workload - CPU 0: 27.40%
+Under workload - CPU 1: 8.29%
+Under workload - CPU 0: 27.40%
+Under workload - CPU 1: 8.29%
+Under workload - CPU 0: 27.40%
+Under workload - CPU 1: 8.29%
+Under workload - CPU 0: 56.60%
+Under workload - CPU 1: 8.73%
+Under workload - CPU 0: 56.60%
+Under workload - CPU 1: 8.73%
+Under workload - CPU 0: 56.60%
+Under workload - CPU 1: 8.73%
+Under workload - CPU 0: 84.00%
+Under workload - CPU 1: 5.16%
+CPU utilization difference: 78.84 percentage points
+OS comparison - CPU 0: 84.00%
+OS comparison - CPU 1: 5.16%
+CPU 0 - Prometheus: 84.00%, mpstat: 90.34%, Difference: 6.34 pp
+CPU 1 - Prometheus: 5.16%, mpstat: 5.62%, Difference: 0.46 pp
+Core-specific workload completed
+Recovery - CPU 0: 90.00%
+Recovery - CPU 1: 4.67%
+Recovery - CPU 0: 90.00%
+Recovery - CPU 1: 4.67%
+Recovery - CPU 0: 90.00%
+Recovery - CPU 1: 4.67%
+Recovery - CPU 0: 67.89%
+Recovery - CPU 1: 2.58%
+Recovery - CPU 0: 67.89%
+Recovery - CPU 1: 2.58%
+Recovery - CPU 0: 67.89%
+Recovery - CPU 1: 2.58%
+Recovery - CPU 0: 38.60%
+Recovery - CPU 1: 2.71%
+Recovery - CPU 0: 38.60%
+Recovery - CPU 1: 2.71%
+Recovery - CPU 0: 38.60%
+Recovery - CPU 1: 2.71%
+Recovery - CPU 0: 9.36%
+Recovery - CPU 1: 2.62%
+S03 - Individual CPU monitoring validated

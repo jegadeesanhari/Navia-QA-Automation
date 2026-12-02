@@ -1,0 +1,11 @@
+{
+  "symbol": "AAPL",
+  "quantity": 12,
+  "averageCost": "$150.00",
+  "marketValue": "$2,275.92",
+  "costBasis": "1800.00",
+  "expectedPnl": "475.92",
+  "actualPnl": "+$475.92",
+  "difference": 0,
+  "tolerance": 0.07
+}

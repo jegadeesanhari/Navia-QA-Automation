@@ -1,0 +1,22 @@
+{
+  "bootId": "e37142be-8bf3-4fc1-ad6e-cbf68cc34da0",
+  "services": [
+    "prometheus",
+    "prometheus-node-exporter",
+    "prometheus-process-exporter",
+    "prometheus-blackbox-exporter",
+    "prometheus-alertmanager",
+    "grafana-server",
+    "navia-backend",
+    "navia-alert-receiver"
+  ],
+  "jobs": [
+    "prometheus",
+    "node",
+    "process",
+    "blackbox",
+    "navia-backend",
+    "alertmanager"
+  ],
+  "checkedAt": "2026-12-01T21:49:04.076Z"
+}

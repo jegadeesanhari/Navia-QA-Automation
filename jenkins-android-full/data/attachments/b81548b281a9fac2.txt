@@ -1,0 +1,8 @@
+Invalid OTP: Rejected
+Expected rejection message: Incorrect code (1/3)
+Rejection message assertion: Passed
+Authentication gate: Enforced
+OTP verification screen: Remained displayed
+Passcode creation: Inaccessible
+Protected dashboard: Inaccessible
+Valid authentication recovery: Successful

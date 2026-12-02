@@ -1,127 +1,13 @@
-
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Navia QA Automation Reports</title>
-    <style>
-        * { box-sizing: border-box; }
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f6f9;
-            color: #1e293b;
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 20px;
-        }
-        h1 { color: #172554; }
-        .subtitle { color: #64748b; }
-        .card {
-            background: white;
-            padding: 24px;
-            margin: 20px 0;
-            border-radius: 10px;
-            border: 1px solid #e2e8f0;
-        }
-        .passed { color: #15803d; }
-        .failed { color: #dc2626; }
-        .bar {
-            background: #dc2626;
-            height: 12px;
-            border-radius: 6px;
-            overflow: hidden;
-            margin: 16px 0;
-        }
-        .bar div {
-            background: #16a34a;
-            height: 100%;
-        }
-        a {
-            display: inline-block;
-            background: #1d4ed8;
-            color: white;
-            padding: 12px 18px;
-            border-radius: 6px;
-            text-decoration: none;
-        }
-        footer {
-            color: #64748b;
-            font-size: 14px;
-            line-height: 1.6;
-        }
-    </style>
-</head>
-<body>
-
-    <h1>Navia QA Automation Assessment</h1>
-
-    <p class="subtitle">
-        Appium | WebdriverIO | Playwright | TypeScript
-    </p>
-
-    <section class="card">
-        <h2>Android - Final Regression</h2>
-        <h3>81.82% Pass Rate</h3>
-        <p>
-            Total: 11 |
-            <span class="passed">Passed: 9</span> |
-            <span class="failed">Failed: 2</span>
-        </p>
-        <div class="bar">
-            <div style="width:81.82%"></div>
-        </div>
-        <p>Duration: 9 minutes 5 seconds</p>
-        <a href="./android/index.html">View Allure Report</a>
-    </section>
-
-    <section class="card">
-        <h2>Monitoring - Full Regression</h2>
-        <h3>88.89% Pass Rate</h3>
-        <p>
-            Total: 18 |
-            <span class="passed">Passed: 16</span> |
-            <span class="failed">Failed: 2</span>
-        </p>
-        <div class="bar">
-            <div style="width:88.89%"></div>
-        </div>
-        <p>Duration: 51 minutes 49 seconds</p>
-        <a href="./monitoring/index.html">View Allure Report</a>
-    </section>
-
-    <section class="card">
-        <h2>Monitoring - Final Retest</h2>
-        <h3 class="passed">100% Pass Rate</h3>
-        <p>
-            Total: 2 |
-            <span class="passed">Passed: 2</span> |
-            Failed: 0
-        </p>
-        <div class="bar">
-            <div style="width:100%"></div>
-        </div>
-        <p>Duration: 6 minutes 24 seconds</p>
-        <a href="./monitoring-retest/index.html">
-            View Allure Report
-        </a>
-    </section>
-
-    <footer>
-        <p>
-            All 18 monitoring scenarios passed across separate
-            regression and retest executions.
-            Original failures have been retained for transparency.
-        </p>
-        <p>
-            iOS execution was blocked due to the unavailability
-            of macOS and Xcode infrastructure.
-        </p>
-        <p>
-            Reports are manually published execution snapshots.
-            Sensitive test credentials have been redacted where identified.
-        </p>
-    </footer>
-
-</body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Navia QA Automation Reports</title><style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;background:#f4f6f9;color:#1e293b;max-width:900px;margin:40px auto;padding:20px}h1{color:#172554}h2{font-size:1.3rem}.subtitle,footer{color:#64748b}.card{background:white;padding:24px;margin:20px 0;border-radius:10px;border:1px solid #e2e8f0}.passed{color:#15803d}.failed{color:#dc2626}.bar{background:#dc2626;height:12px;border-radius:6px;overflow:hidden;margin:16px 0}.bar div{background:#16a34a;height:100%}a{display:inline-block;background:#1d4ed8;color:white;padding:12px 18px;border-radius:6px;text-decoration:none}footer{font-size:14px;line-height:1.6}.metrics{display:flex;gap:32px;flex-wrap:wrap}.metrics strong{display:block;font-size:2rem}p{line-height:1.5}</style></head><body>
+<h1>Navia QA Automation Assessment</h1><p class="subtitle">Appium | WebdriverIO | Playwright | TypeScript | Jenkins | Allure</p>
+<section class="card"><h2>Latest full Jenkins regressions</h2><div class="metrics"><div><strong>29</strong>Executed</div><div class="passed"><strong>26</strong>Passed</div><div class="failed"><strong>3</strong>Failed</div></div><div class="bar"><div style="width:89.66%"></div></div><h3>89.66% Pass Rate</h3><p>Android and monitoring full regressions only. Smoke tests and blocked iOS execution are excluded.</p></section>
+<h2>Jenkins CI execution</h2><section class="card"><h2>Monitoring Smoke — Build #5</h2><h3>100.00% Pass Rate</h3><p>Total: 3 | <span class="passed">Passed: 3</span> | <span class="failed">Failed: 0</span></p><div class="bar"><div style="width:100.00%"></div></div><p>Allure duration: 23 seconds</p><p>Jenkins: <strong class="passed">SUCCESS</strong></p><a href="./jenkins-monitoring-smoke/index.html">View Allure Report</a></section>
+<section class="card"><h2>Android Smoke — Build #6</h2><h3>100.00% Pass Rate</h3><p>Total: 2 | <span class="passed">Passed: 2</span> | <span class="failed">Failed: 0</span></p><div class="bar"><div style="width:100.00%"></div></div><p>Allure duration: 1 minute 37 seconds</p><p>Jenkins: <strong class="passed">SUCCESS</strong></p><a href="./jenkins-android-smoke/index.html">View Allure Report</a></section>
+<section class="card"><h2>Android Full — Build #7</h2><h3>81.82% Pass Rate</h3><p>Total: 11 | <span class="passed">Passed: 9</span> | <span class="failed">Failed: 2</span></p><div class="bar"><div style="width:81.82%"></div></div><p>Allure duration: 9 minutes</p><p>Jenkins: <strong class="failed">FAILURE</strong></p><a href="./jenkins-android-full/index.html">View Allure Report</a></section>
+<section class="card"><h2>Monitoring Full — Build #8</h2><h3>94.44% Pass Rate</h3><p>Total: 18 | <span class="passed">Passed: 17</span> | <span class="failed">Failed: 1</span></p><div class="bar"><div style="width:94.44%"></div></div><p>Allure duration: 44 minutes 5 seconds</p><p>Jenkins: <strong class="failed">FAILURE</strong></p><a href="./jenkins-monitoring-full/index.html">View Allure Report</a></section>
+<h2>Local execution</h2><section class="card"><h2>Android — Final Regression</h2><h3>81.82% Pass Rate</h3><p>Total: 11 | <span class="passed">Passed: 9</span> | <span class="failed">Failed: 2</span></p><div class="bar"><div style="width:81.82%"></div></div><p>Allure duration: 9 minutes 5 seconds</p><a href="./android/index.html">View Allure Report</a></section>
+<section class="card"><h2>Monitoring — Full Regression</h2><h3>88.89% Pass Rate</h3><p>Total: 18 | <span class="passed">Passed: 16</span> | <span class="failed">Failed: 2</span></p><div class="bar"><div style="width:88.89%"></div></div><p>Allure duration: 51 minutes 49 seconds</p><a href="./monitoring/index.html">View Allure Report</a></section>
+<section class="card"><h2>Monitoring — Final Retest</h2><h3>100.00% Pass Rate</h3><p>Total: 2 | <span class="passed">Passed: 2</span> | <span class="failed">Failed: 0</span></p><div class="bar"><div style="width:100.00%"></div></div><p>Allure duration: 6 minutes 24 seconds</p><a href="./monitoring-retest/index.html">View Allure Report</a></section>
+<footer><p>Android failures: AND-001 (Sell Review disabled) and AND-002 (duplicate order submission). The latest monitoring regression failed the RAM Critical alert persistence scenario (MON-004). All 18 monitoring tests passed across separate local regression and retest executions, not in a single run.</p><p>iOS execution was blocked by the unavailability of macOS and Xcode. Android A12 was not executed. TypeScript was used instead of the requested Java stack; evaluator approval is unconfirmed.</p><p>Reports are manually published execution snapshots. Identified sensitive test credentials have been redacted. Original failures are retained for transparency.</p><p><a href="https://github.com/jegadeesanhari/Navia-QA-Automation">View source repository</a></p></footer></body></html>

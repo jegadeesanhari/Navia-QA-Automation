@@ -1,0 +1,90 @@
+{
+  "query": "100 * (1 - avg(rate(node_cpu_seconds_total{mode=\"idle\",job=\"node\"}[1m])))",
+  "samples": [
+    {
+      "timestamp": "2026-12-01T21:44:24.304Z",
+      "phase": "Baseline readiness",
+      "cpuUsagePercent": 18.53720330696069
+    },
+    {
+      "timestamp": "2026-12-01T21:44:24.313Z",
+      "phase": "Baseline",
+      "cpuUsagePercent": 18.53720330696069
+    },
+    {
+      "timestamp": "2026-12-01T21:44:24.340Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 18.53720330696069
+    },
+    {
+      "timestamp": "2026-12-01T21:44:29.351Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 19.733333333333334
+    },
+    {
+      "timestamp": "2026-12-01T21:44:34.364Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 19.733333333333334
+    },
+    {
+      "timestamp": "2026-12-01T21:44:39.385Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 19.733333333333334
+    },
+    {
+      "timestamp": "2026-12-01T21:44:44.396Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 32.266666666666644
+    },
+    {
+      "timestamp": "2026-12-01T21:44:49.417Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 32.266666666666644
+    },
+    {
+      "timestamp": "2026-12-01T21:44:54.435Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 32.266666666666644
+    },
+    {
+      "timestamp": "2026-12-01T21:44:59.476Z",
+      "phase": "Under workload",
+      "cpuUsagePercent": 47.7328716958519
+    },
+    {
+      "timestamp": "2026-12-01T21:45:58.177Z",
+      "phase": "Recovery",
+      "cpuUsagePercent": 51.761306811868025
+    },
+    {
+      "timestamp": "2026-12-01T21:46:03.206Z",
+      "phase": "Recovery",
+      "cpuUsagePercent": 51.761306811868025
+    },
+    {
+      "timestamp": "2026-12-01T21:46:08.233Z",
+      "phase": "Recovery",
+      "cpuUsagePercent": 51.761306811868025
+    },
+    {
+      "timestamp": "2026-12-01T21:46:13.260Z",
+      "phase": "Recovery",
+      "cpuUsagePercent": 39.07777777777787
+    },
+    {
+      "timestamp": "2026-12-01T21:46:18.281Z",
+      "phase": "Recovery",
+      "cpuUsagePercent": 39.07777777777787
+    },
+    {
+      "timestamp": "2026-12-01T21:46:23.302Z",
+      "phase": "Recovery",
+      "cpuUsagePercent": 39.07777777777787
+    },
+    {
+      "timestamp": "2026-12-01T21:46:28.328Z",
+      "phase": "Recovery",
+      "cpuUsagePercent": 22.3222222222224
+    }
+  ]
+}

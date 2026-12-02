@@ -1,0 +1,34 @@
+[
+  {
+    "phase": "Baseline",
+    "timestamp": "2026-12-01T22:07:02.053Z",
+    "pid": 1625,
+    "rss": 19378176,
+    "virtual": 400355328,
+    "swap": 0,
+    "up": 1,
+    "count": 1,
+    "promRSS": 19431424,
+    "promVirtual": 400355328,
+    "rssDifference": 53248,
+    "virtualDifference": 0
+  },
+  {
+    "phase": "Backend activity",
+    "successfulHealthRequests": 10
+  },
+  {
+    "phase": "After backend activity",
+    "timestamp": "2026-12-01T22:07:05.278Z",
+    "pid": 1625,
+    "rss": 19378176,
+    "virtual": 400355328,
+    "swap": 0,
+    "up": 1,
+    "count": 1,
+    "promRSS": 19431424,
+    "promVirtual": 400355328,
+    "rssDifference": 53248,
+    "virtualDifference": 0
+  }
+]

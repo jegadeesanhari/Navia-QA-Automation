@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify that an incorrect OTP is rejected, protected trading functionality remains inaccessible, and valid authentication can subsequently be completed.","36632","A02 - Validate invalid OTP authentication","Android - Authentication","2026-12-02","passed","2026-12-02","","","",""
+"Verify that a valid customer can authenticate, access the protected dashboard, and is required to authenticate again after application relaunch.","59936","A01 - Verify successful authentication","Android - Authentication","2026-12-02","passed","2026-12-02","","","",""

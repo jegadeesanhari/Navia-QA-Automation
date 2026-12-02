@@ -1,0 +1,7 @@
+Test case: A06 - Place and validate market Sell order
+Execution status: Failed
+Failure reason: Expect $(`id=order.reviewButton`) to be enabled
+
+Expected: "enabled"
+Received: "not enabled"
+Evidence file prefix: evidence/android/A06_-_Place_and_validate_market_Sell_order_1796159663343

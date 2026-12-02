@@ -1,0 +1,5 @@
+{
+  "exitCode": 0,
+  "stdout": "stress-ng: info:  [4116] setting to a 1 min 30 secs run per stressor\nstress-ng: info:  [4116] dispatching hogs: 2 cpu\nstress-ng: info:  [4116] note: system has only 1058 MB of free memory and swap, recommend using --oom-avoid\nstress-ng: info:  [4118] cpu: for stable load results, select a specific cpu stress method with --cpu-method other than 'all'\nstress-ng: info:  [4117] cpu: for stable load results, select a specific cpu stress method with --cpu-method other than 'all'\nstress-ng: metrc: [4116] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s\nstress-ng: metrc: [4116]                           (secs)    (secs)    (secs)   (real time) (usr+sys time)\nstress-ng: metrc: [4116] cpu              125504     90.01     86.14      0.23      1394.40        1453.09\nstress-ng: info:  [4116] skipped: 0\nstress-ng: info:  [4116] passed: 2: cpu (2)\nstress-ng: info:  [4116] failed: 0\nstress-ng: info:  [4116] metrics untrustworthy: 0\nstress-ng: info:  [4116] successful run completed in 1 min 30.02 secs\n",
+  "stderr": ""
+}

@@ -1,0 +1,494 @@
+baseline 35.81645096170597
+RAM workload configuration: {
+  totalMiB: 1905.99609375,
+  availableMiB: 1198.54296875,
+  allocationMiB: 855,
+  targetPercent: 82
+}
+load 35.81645096170597
+load 80.34574277311528
+alert 80.34574277311528
+RAMUsageCritical: Inactive - waiting for threshold
+alert 80.34574277311528
+RAMUsageCritical: Inactive - waiting for threshold
+alert 80.34574277311528
+New alert activation: 2026-12-01T22:16:37.696281154Z
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 1.56,
+  ramUsage: 80.34574277311528
+}
+alert 81.57111090616579
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 6.919,
+  ramUsage: 81.57111090616579
+}
+alert 81.57111090616579
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 12.391,
+  ramUsage: 81.57111090616579
+}
+alert 81.57111090616579
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 17.618,
+  ramUsage: 81.57111090616579
+}
+alert 81.53094162132251
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 22.859,
+  ramUsage: 81.53094162132251
+}
+alert 81.53094162132251
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 28.098,
+  ramUsage: 81.53094162132251
+}
+alert 81.53094162132251
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 33.333,
+  ramUsage: 81.53094162132251
+}
+alert 80.80953405679035
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 38.69,
+  ramUsage: 80.80953405679035
+}
+alert 80.80953405679035
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 43.922,
+  ramUsage: 80.80953405679035
+}
+alert 80.80953405679035
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 49.209,
+  ramUsage: 80.80953405679035
+}
+alert 80.95443040568928
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 54.471,
+  ramUsage: 80.95443040568928
+}
+alert 80.95443040568928
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 59.754,
+  ramUsage: 80.95443040568928
+}
+alert 80.95443040568928
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 65.184,
+  ramUsage: 80.95443040568928
+}
+alert 81.72359023230553
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 70.441,
+  ramUsage: 81.72359023230553
+}
+alert 81.72359023230553
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 75.827,
+  ramUsage: 81.72359023230553
+}
+alert 81.340137518317
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 82.649,
+  ramUsage: 81.340137518317
+}
+alert 81.340137518317
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 88.176,
+  ramUsage: 81.340137518317
+}
+alert 81.340137518317
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 93.439,
+  ramUsage: 81.340137518317
+}
+alert 79.09721581768063
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 98.735,
+  ramUsage: 79.09721581768063
+}
+alert 79.09721581768063
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:16:37.696281154Z',
+  elapsedSeconds: 104.003,
+  ramUsage: 79.09721581768063
+}
+alert 79.09721581768063
+RAMUsageCritical: Inactive - waiting for threshold
+Alert persistence timer reset
+alert 78.89309026817097
+RAMUsageCritical: Inactive - waiting for threshold
+alert 78.89309026817097
+RAMUsageCritical: Inactive - waiting for threshold
+alert 78.89309026817097
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.98585877217252
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.98585877217252
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.8702696055827
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.8702696055827
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.8702696055827
+RAMUsageCritical: Inactive - waiting for threshold
+alert 80.03443081557995
+RAMUsageCritical: Inactive - waiting for threshold
+alert 80.03443081557995
+RAMUsageCritical: Inactive - waiting for threshold
+alert 80.03443081557995
+New alert activation: 2026-12-01T22:19:22.696281154Z
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 2.371,
+  ramUsage: 80.03443081557995
+}
+alert 80.7378031909988
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 7.619,
+  ramUsage: 80.7378031909988
+}
+alert 80.7378031909988
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 12.859,
+  ramUsage: 80.7378031909988
+}
+alert 80.7378031909988
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 18.389,
+  ramUsage: 80.7378031909988
+}
+alert 80.39390492586102
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 23.763,
+  ramUsage: 80.39390492586102
+}
+alert 80.39390492586102
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 28.994,
+  ramUsage: 80.39390492586102
+}
+alert 80.39390492586102
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 34.607,
+  ramUsage: 80.39390492586102
+}
+alert 80.80645987682786
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 39.865,
+  ramUsage: 80.80645987682786
+}
+alert 80.80645987682786
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 45.201,
+  ramUsage: 80.80645987682786
+}
+alert 79.86227673768023
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 51.188,
+  ramUsage: 79.86227673768023
+}
+alert 79.86227673768023
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:19:22.696281154Z',
+  elapsedSeconds: 56.439,
+  ramUsage: 79.86227673768023
+}
+alert 79.86227673768023
+RAMUsageCritical: Inactive - waiting for threshold
+Alert persistence timer reset
+alert 81.27148083248792
+RAMUsageCritical: Inactive - waiting for threshold
+alert 81.27148083248792
+RAMUsageCritical: Inactive - waiting for threshold
+alert 81.27148083248792
+New alert activation: 2026-12-01T22:20:37.696281154Z
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:20:37.696281154Z',
+  elapsedSeconds: 3.276,
+  ramUsage: 81.27148083248792
+}
+alert 80.8277741912345
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:20:37.696281154Z',
+  elapsedSeconds: 8.922,
+  ramUsage: 80.8277741912345
+}
+alert 80.8277741912345
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:20:37.696281154Z',
+  elapsedSeconds: 14.171,
+  ramUsage: 80.8277741912345
+}
+alert 80.8277741912345
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:20:37.696281154Z',
+  elapsedSeconds: 19.537,
+  ramUsage: 80.8277741912345
+}
+alert 79.98339942820253
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:20:37.696281154Z',
+  elapsedSeconds: 25.248,
+  ramUsage: 79.98339942820253
+}
+alert 79.98339942820253
+RAMUsageCritical: Inactive - waiting for threshold
+Alert persistence timer reset
+alert 77.92677303329337
+RAMUsageCritical: Inactive - waiting for threshold
+alert 77.92677303329337
+RAMUsageCritical: Inactive - waiting for threshold
+alert 77.92677303329337
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.53169991904659
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.53169991904659
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.53169991904659
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.41016733786263
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.41016733786263
+RAMUsageCritical: Inactive - waiting for threshold
+alert 79.41016733786263
+RAMUsageCritical: Inactive - waiting for threshold
+alert 80.2266695359013
+RAMUsageCritical: Inactive - waiting for threshold
+alert 80.2266695359013
+RAMUsageCritical: Inactive - waiting for threshold
+alert 80.2266695359013
+New alert activation: 2026-12-01T22:22:07.696281154Z
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 3.76,
+  ramUsage: 80.2266695359013
+}
+alert 80.13792820765062
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 9.011,
+  ramUsage: 80.13792820765062
+}
+alert 80.13792820765062
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 14.243,
+  ramUsage: 80.13792820765062
+}
+alert 80.13792820765062
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 19.494,
+  ramUsage: 80.13792820765062
+}
+alert 81.18724830151557
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 24.75,
+  ramUsage: 81.18724830151557
+}
+alert 81.18724830151557
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 29.999,
+  ramUsage: 81.18724830151557
+}
+alert 81.19175709879389
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 35.237,
+  ramUsage: 81.19175709879389
+}
+alert 81.19175709879389
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 40.472,
+  ramUsage: 81.19175709879389
+}
+alert 81.19175709879389
+Alert status: {
+  name: 'RAMUsageCritical',
+  state: 'pending',
+  activeAt: '2026-12-01T22:22:07.696281154Z',
+  elapsedSeconds: 45.767,
+  ramUsage: 81.19175709879389
+}
+RAM workload result: {
+  result: {
+    exitCode: 0,
+    stdout: 'Adaptive ram started, target=82%, initial=855, allocated=855 MiB\n' +
+      'Metric=35.82% target=82% duty=0% allocated=855 MiB available=350.9 MiB\n' +
+      'Page sweep checksum=218880\n' +
+      'Metric=80.35% target=82% duty=0% allocated=855 MiB available=352.1 MiB\n' +
+      'Page sweep checksum=218880\n' +
+      'Metric=81.57% target=82% duty=0% allocated=855 MiB available=351.5 MiB\n' +
+      'Page sweep checksum=218880\n' +
+      'Metric=81.53% target=82% duty=0% allocated=855 MiB available=369.3 MiB\n' +
+      'Page sweep checksum=218880\n' +
+      'Metric=80.81% target=82% duty=0% allocated=855 MiB available=362.3 MiB\n' +
+      'Page sweep checksum=222976\n' +
+      'Metric=80.95% target=82% duty=0% allocated=871 MiB available=348.1 MiB\n' +
+      'Page sweep checksum=222976\n' +
+      'Metric=81.72% target=82% duty=0% allocated=871 MiB available=344.8 MiB\n' +
+      'Page sweep checksum=222976\n' +
+      'Metric=81.34% target=82% duty=0% allocated=871 MiB available=401.0 MiB\n' +
+      'Page sweep checksum=222976\n' +
+      'Metric=79.10% target=82% duty=0% allocated=871 MiB available=398.9 MiB\n' +
+      'Metric=78.89% target=82% duty=0% allocated=887 MiB available=381.3 MiB\n' +
+      'Page sweep checksum=227072\n' +
+      'Metric=79.99% target=82% duty=0% allocated=887 MiB available=383.2 MiB\n' +
+      'Page sweep checksum=227072\n' +
+      'Metric=79.87% target=82% duty=0% allocated=887 MiB available=380.3 MiB\n' +
+      'Page sweep checksum=231168\n' +
+      'Metric=80.03% target=82% duty=0% allocated=903 MiB available=366.8 MiB\n' +
+      'Page sweep checksum=231168\n' +
+      'Metric=80.74% target=82% duty=0% allocated=903 MiB available=370.2 MiB\n' +
+      'Page sweep checksum=235264\n' +
+      'Metric=80.39% target=82% duty=0% allocated=919 MiB available=365.5 MiB\n' +
+      'Page sweep checksum=235264\n' +
+      'Metric=80.81% target=82% duty=0% allocated=919 MiB available=388.9 MiB\n' +
+      'Page sweep checksum=239360\n' +
+      'Metric=79.86% target=82% duty=0% allocated=935 MiB available=363.4 MiB\n' +
+      'Page sweep checksum=239360\n' +
+      'Metric=81.27% target=82% duty=0% allocated=935 MiB available=371.0 MiB\n' +
+      'Page sweep checksum=239360\n' +
+      'Metric=79.98% target=82% duty=0% allocated=935 MiB available=393.5 MiB\n' +
+      'Page sweep checksum=239360\n' +
+      'Metric=77.93% target=82% duty=0% allocated=935 MiB available=426.2 MiB\n' +
+      'Page sweep checksum=247552\n' +
+      'Metric=79.53% target=82% duty=0% allocated=967 MiB available=396.6 MiB\n' +
+      'Page sweep checksum=247552\n' +
+      'Metric=79.41% target=82% duty=0% allocated=967 MiB available=394.8 MiB\n' +
+      'Page sweep checksum=251648\n' +
+      'Metric=80.23% target=82% duty=0% allocated=983 MiB available=398.9 MiB\n' +
+      'Page sweep checksum=251648\n' +
+      'Metric=80.14% target=82% duty=0% allocated=983 MiB available=374.6 MiB\n' +
+      'Page sweep checksum=255744\n' +
+      'Metric=81.19% target=82% duty=0% allocated=999 MiB available=366.3 MiB\n' +
+      'Page sweep checksum=255744\n' +
+      'Metric=81.19% target=82% duty=0% allocated=999 MiB available=358.0 MiB\n' +
+      'Page sweep checksum=255744\n' +
+      'Memory released\n',
+    stderr: ''
+  },
+  error: null
+}
+cleanup 81.19175709879389
+cleanup 28.961644481334602

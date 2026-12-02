@@ -1,0 +1,207 @@
+{
+  "perCoreQuery": "100 * (1 - rate(node_cpu_seconds_total{mode=\"idle\",job=\"node\"}[1m]))",
+  "cpuModeQuery": "100 * rate(node_cpu_seconds_total{job=\"node\",mode=~\"idle|user|system\"}[1m])",
+  "loadAverageQuery": "{__name__=~\"node_load1|node_load5|node_load15\",job=\"node\"}",
+  "samples": [
+    {
+      "timestamp": "2026-12-01T21:46:32.698Z",
+      "phase": "Baseline readiness",
+      "utilization": {
+        "0": 22.577777777777975,
+        "1": 22.066666666666812
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:46:37.724Z",
+      "phase": "Baseline readiness",
+      "utilization": {
+        "0": 22.577777777777975,
+        "1": 22.066666666666812
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:46:42.763Z",
+      "phase": "Baseline readiness",
+      "utilization": {
+        "0": 8.177777777777672,
+        "1": 9.199999999999974
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:46:42.785Z",
+      "phase": "Baseline",
+      "utilization": {
+        "0": 8.177777777777672,
+        "1": 9.199999999999974
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:46:43.548Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 8.177777777777672,
+        "1": 9.199999999999974
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:46:48.576Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 8.177777777777672,
+        "1": 9.199999999999974
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:46:53.592Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 8.177777777777672,
+        "1": 9.199999999999974
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:46:58.618Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 27.4000000000001,
+        "1": 8.28888888888869
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:47:03.637Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 27.4000000000001,
+        "1": 8.28888888888869
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:47:08.662Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 27.4000000000001,
+        "1": 8.28888888888869
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:47:13.689Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 56.59999999999981,
+        "1": 8.733333333333238
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:47:18.714Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 56.59999999999981,
+        "1": 8.733333333333238
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:47:23.736Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 56.59999999999981,
+        "1": 8.733333333333238
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:47:28.757Z",
+      "phase": "Under workload",
+      "utilization": {
+        "0": 84.00000000000016,
+        "1": 5.155555555555424
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:47:35.013Z",
+      "phase": "OS comparison",
+      "utilization": {
+        "0": 84.00000000000016,
+        "1": 5.155555555555424
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:14.211Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 90,
+        "1": 4.66666666666673
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:19.246Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 90,
+        "1": 4.66666666666673
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:24.281Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 90,
+        "1": 4.66666666666673
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:29.304Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 67.8888888888888,
+        "1": 2.5777777777777233
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:34.334Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 67.8888888888888,
+        "1": 2.5777777777777233
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:39.359Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 67.8888888888888,
+        "1": 2.5777777777777233
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:44.395Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 38.60000000000001,
+        "1": 2.7111111111111863
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:49.420Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 38.60000000000001,
+        "1": 2.7111111111111863
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:54.452Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 38.60000000000001,
+        "1": 2.7111111111111863
+      }
+    },
+    {
+      "timestamp": "2026-12-01T21:48:59.478Z",
+      "phase": "Recovery",
+      "utilization": {
+        "0": 9.355555555555394,
+        "1": 2.622222222222126
+      }
+    }
+  ]
+}

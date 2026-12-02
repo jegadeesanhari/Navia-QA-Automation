@@ -1,0 +1,1421 @@
+[
+  {
+    "phase": "baseline",
+    "value": 35.81645096170597,
+    "time": "2026-12-01T22:16:21.180Z"
+  },
+  {
+    "rule": {
+      "state": "inactive",
+      "name": "RAMUsageCritical",
+      "query": "navia:ram_usage_percent >= 80",
+      "duration": 180,
+      "keepFiringFor": 0,
+      "labels": {
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is {{ $value }} percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "alerts": [],
+      "health": "ok",
+      "evaluationTime": 0.0001554,
+      "lastEvaluation": "2026-12-01T22:16:07.698401645Z",
+      "type": "alerting"
+    }
+  },
+  {
+    "total": 1905.99609375,
+    "available": 1198.54296875,
+    "allocation": 855
+  },
+  {
+    "phase": "load",
+    "value": 35.81645096170597,
+    "time": "2026-12-01T22:16:22.145Z"
+  },
+  {
+    "phase": "load",
+    "value": 80.34574277311528,
+    "time": "2026-12-01T22:16:28.252Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.34574277311528,
+    "time": "2026-12-01T22:16:28.468Z"
+  },
+  {
+    "state": "inactive",
+    "value": 80.34574277311528,
+    "timestamp": "2026-12-01T22:16:28.473Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.34574277311528,
+    "time": "2026-12-01T22:16:34.012Z"
+  },
+  {
+    "state": "inactive",
+    "value": 80.34574277311528,
+    "timestamp": "2026-12-01T22:16:34.020Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.34574277311528,
+    "time": "2026-12-01T22:16:39.251Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.34574277311528 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.034574277311528e+01"
+    },
+    "elapsedSeconds": 1.56,
+    "timestamp": "2026-12-01T22:16:39.256Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.57111090616579,
+    "time": "2026-12-01T22:16:44.610Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.34574277311528 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.034574277311528e+01"
+    },
+    "elapsedSeconds": 6.919,
+    "timestamp": "2026-12-01T22:16:44.616Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.57111090616579,
+    "time": "2026-12-01T22:16:50.062Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.34574277311528 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.034574277311528e+01"
+    },
+    "elapsedSeconds": 12.391,
+    "timestamp": "2026-12-01T22:16:50.087Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.57111090616579,
+    "time": "2026-12-01T22:16:55.310Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.57111090616579 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.157111090616579e+01"
+    },
+    "elapsedSeconds": 17.618,
+    "timestamp": "2026-12-01T22:16:55.314Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.53094162132251,
+    "time": "2026-12-01T22:17:00.550Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.57111090616579 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.157111090616579e+01"
+    },
+    "elapsedSeconds": 22.859,
+    "timestamp": "2026-12-01T22:17:00.555Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.53094162132251,
+    "time": "2026-12-01T22:17:05.790Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.57111090616579 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.157111090616579e+01"
+    },
+    "elapsedSeconds": 28.098,
+    "timestamp": "2026-12-01T22:17:05.795Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.53094162132251,
+    "time": "2026-12-01T22:17:11.025Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.53094162132251 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.153094162132251e+01"
+    },
+    "elapsedSeconds": 33.333,
+    "timestamp": "2026-12-01T22:17:11.029Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.80953405679035,
+    "time": "2026-12-01T22:17:16.379Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.53094162132251 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.153094162132251e+01"
+    },
+    "elapsedSeconds": 38.69,
+    "timestamp": "2026-12-01T22:17:16.386Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.80953405679035,
+    "time": "2026-12-01T22:17:21.612Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.53094162132251 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.153094162132251e+01"
+    },
+    "elapsedSeconds": 43.922,
+    "timestamp": "2026-12-01T22:17:21.618Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.80953405679035,
+    "time": "2026-12-01T22:17:26.897Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.80953405679035 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.080953405679035e+01"
+    },
+    "elapsedSeconds": 49.209,
+    "timestamp": "2026-12-01T22:17:26.905Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.95443040568928,
+    "time": "2026-12-01T22:17:32.163Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.80953405679035 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.080953405679035e+01"
+    },
+    "elapsedSeconds": 54.471,
+    "timestamp": "2026-12-01T22:17:32.167Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.95443040568928,
+    "time": "2026-12-01T22:17:37.447Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.80953405679035 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.080953405679035e+01"
+    },
+    "elapsedSeconds": 59.754,
+    "timestamp": "2026-12-01T22:17:37.450Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.95443040568928,
+    "time": "2026-12-01T22:17:42.876Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.95443040568928 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.095443040568928e+01"
+    },
+    "elapsedSeconds": 65.184,
+    "timestamp": "2026-12-01T22:17:42.880Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.72359023230553,
+    "time": "2026-12-01T22:17:48.133Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.95443040568928 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.095443040568928e+01"
+    },
+    "elapsedSeconds": 70.441,
+    "timestamp": "2026-12-01T22:17:48.137Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.72359023230553,
+    "time": "2026-12-01T22:17:53.519Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.72359023230553 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.172359023230553e+01"
+    },
+    "elapsedSeconds": 75.827,
+    "timestamp": "2026-12-01T22:17:53.523Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.340137518317,
+    "time": "2026-12-01T22:18:00.339Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.72359023230553 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.172359023230553e+01"
+    },
+    "elapsedSeconds": 82.649,
+    "timestamp": "2026-12-01T22:18:00.345Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.340137518317,
+    "time": "2026-12-01T22:18:05.866Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.72359023230553 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.172359023230553e+01"
+    },
+    "elapsedSeconds": 88.176,
+    "timestamp": "2026-12-01T22:18:05.873Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.340137518317,
+    "time": "2026-12-01T22:18:11.131Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.340137518317 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.1340137518317e+01"
+    },
+    "elapsedSeconds": 93.439,
+    "timestamp": "2026-12-01T22:18:11.135Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.09721581768063,
+    "time": "2026-12-01T22:18:16.426Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.340137518317 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.1340137518317e+01"
+    },
+    "elapsedSeconds": 98.735,
+    "timestamp": "2026-12-01T22:18:16.432Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.09721581768063,
+    "time": "2026-12-01T22:18:21.694Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.340137518317 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:16:37.696281154Z",
+      "value": "8.1340137518317e+01"
+    },
+    "elapsedSeconds": 104.003,
+    "timestamp": "2026-12-01T22:18:21.699Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.09721581768063,
+    "time": "2026-12-01T22:18:27.082Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.09721581768063,
+    "timestamp": "2026-12-01T22:18:27.087Z"
+  },
+  {
+    "phase": "alert",
+    "value": 78.89309026817097,
+    "time": "2026-12-01T22:18:32.339Z"
+  },
+  {
+    "state": "inactive",
+    "value": 78.89309026817097,
+    "timestamp": "2026-12-01T22:18:32.344Z"
+  },
+  {
+    "phase": "alert",
+    "value": 78.89309026817097,
+    "time": "2026-12-01T22:18:37.575Z"
+  },
+  {
+    "state": "inactive",
+    "value": 78.89309026817097,
+    "timestamp": "2026-12-01T22:18:37.579Z"
+  },
+  {
+    "phase": "alert",
+    "value": 78.89309026817097,
+    "time": "2026-12-01T22:18:42.856Z"
+  },
+  {
+    "state": "inactive",
+    "value": 78.89309026817097,
+    "timestamp": "2026-12-01T22:18:42.863Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.98585877217252,
+    "time": "2026-12-01T22:18:48.091Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.98585877217252,
+    "timestamp": "2026-12-01T22:18:48.094Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.98585877217252,
+    "time": "2026-12-01T22:18:53.340Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.98585877217252,
+    "timestamp": "2026-12-01T22:18:53.344Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.8702696055827,
+    "time": "2026-12-01T22:18:58.585Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.8702696055827,
+    "timestamp": "2026-12-01T22:18:58.591Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.8702696055827,
+    "time": "2026-12-01T22:19:03.819Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.8702696055827,
+    "timestamp": "2026-12-01T22:19:03.823Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.8702696055827,
+    "time": "2026-12-01T22:19:09.073Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.8702696055827,
+    "timestamp": "2026-12-01T22:19:09.078Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.03443081557995,
+    "time": "2026-12-01T22:19:14.333Z"
+  },
+  {
+    "state": "inactive",
+    "value": 80.03443081557995,
+    "timestamp": "2026-12-01T22:19:14.337Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.03443081557995,
+    "time": "2026-12-01T22:19:19.822Z"
+  },
+  {
+    "state": "inactive",
+    "value": 80.03443081557995,
+    "timestamp": "2026-12-01T22:19:19.825Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.03443081557995,
+    "time": "2026-12-01T22:19:25.063Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.03443081557995 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.003443081557995e+01"
+    },
+    "elapsedSeconds": 2.371,
+    "timestamp": "2026-12-01T22:19:25.067Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.7378031909988,
+    "time": "2026-12-01T22:19:30.310Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.03443081557995 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.003443081557995e+01"
+    },
+    "elapsedSeconds": 7.619,
+    "timestamp": "2026-12-01T22:19:30.315Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.7378031909988,
+    "time": "2026-12-01T22:19:35.552Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.03443081557995 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.003443081557995e+01"
+    },
+    "elapsedSeconds": 12.859,
+    "timestamp": "2026-12-01T22:19:35.556Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.7378031909988,
+    "time": "2026-12-01T22:19:41.078Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.7378031909988 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.07378031909988e+01"
+    },
+    "elapsedSeconds": 18.389,
+    "timestamp": "2026-12-01T22:19:41.086Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.39390492586102,
+    "time": "2026-12-01T22:19:46.454Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.7378031909988 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.07378031909988e+01"
+    },
+    "elapsedSeconds": 23.763,
+    "timestamp": "2026-12-01T22:19:46.459Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.39390492586102,
+    "time": "2026-12-01T22:19:51.686Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.7378031909988 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.07378031909988e+01"
+    },
+    "elapsedSeconds": 28.994,
+    "timestamp": "2026-12-01T22:19:51.690Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.39390492586102,
+    "time": "2026-12-01T22:19:57.283Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.39390492586102 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.039390492586102e+01"
+    },
+    "elapsedSeconds": 34.607,
+    "timestamp": "2026-12-01T22:19:57.303Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.80645987682786,
+    "time": "2026-12-01T22:20:02.557Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.39390492586102 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.039390492586102e+01"
+    },
+    "elapsedSeconds": 39.865,
+    "timestamp": "2026-12-01T22:20:02.561Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.80645987682786,
+    "time": "2026-12-01T22:20:07.891Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.80645987682786 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.080645987682786e+01"
+    },
+    "elapsedSeconds": 45.201,
+    "timestamp": "2026-12-01T22:20:07.898Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.86227673768023,
+    "time": "2026-12-01T22:20:13.879Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.80645987682786 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.080645987682786e+01"
+    },
+    "elapsedSeconds": 51.188,
+    "timestamp": "2026-12-01T22:20:13.884Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.86227673768023,
+    "time": "2026-12-01T22:20:19.129Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.80645987682786 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:19:22.696281154Z",
+      "value": "8.080645987682786e+01"
+    },
+    "elapsedSeconds": 56.439,
+    "timestamp": "2026-12-01T22:20:19.135Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.86227673768023,
+    "time": "2026-12-01T22:20:24.791Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.86227673768023,
+    "timestamp": "2026-12-01T22:20:24.796Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.27148083248792,
+    "time": "2026-12-01T22:20:30.310Z"
+  },
+  {
+    "state": "inactive",
+    "value": 81.27148083248792,
+    "timestamp": "2026-12-01T22:20:30.316Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.27148083248792,
+    "time": "2026-12-01T22:20:35.613Z"
+  },
+  {
+    "state": "inactive",
+    "value": 81.27148083248792,
+    "timestamp": "2026-12-01T22:20:35.619Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.27148083248792,
+    "time": "2026-12-01T22:20:40.962Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.27148083248792 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:20:37.696281154Z",
+      "value": "8.127148083248792e+01"
+    },
+    "elapsedSeconds": 3.276,
+    "timestamp": "2026-12-01T22:20:40.972Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.8277741912345,
+    "time": "2026-12-01T22:20:46.612Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.27148083248792 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:20:37.696281154Z",
+      "value": "8.127148083248792e+01"
+    },
+    "elapsedSeconds": 8.922,
+    "timestamp": "2026-12-01T22:20:46.618Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.8277741912345,
+    "time": "2026-12-01T22:20:51.863Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.27148083248792 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:20:37.696281154Z",
+      "value": "8.127148083248792e+01"
+    },
+    "elapsedSeconds": 14.171,
+    "timestamp": "2026-12-01T22:20:51.867Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.8277741912345,
+    "time": "2026-12-01T22:20:57.224Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.8277741912345 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:20:37.696281154Z",
+      "value": "8.08277741912345e+01"
+    },
+    "elapsedSeconds": 19.537,
+    "timestamp": "2026-12-01T22:20:57.233Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.98339942820253,
+    "time": "2026-12-01T22:21:02.939Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.8277741912345 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:20:37.696281154Z",
+      "value": "8.08277741912345e+01"
+    },
+    "elapsedSeconds": 25.248,
+    "timestamp": "2026-12-01T22:21:02.944Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.98339942820253,
+    "time": "2026-12-01T22:21:08.215Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.98339942820253,
+    "timestamp": "2026-12-01T22:21:08.219Z"
+  },
+  {
+    "phase": "alert",
+    "value": 77.92677303329337,
+    "time": "2026-12-01T22:21:13.548Z"
+  },
+  {
+    "state": "inactive",
+    "value": 77.92677303329337,
+    "timestamp": "2026-12-01T22:21:13.552Z"
+  },
+  {
+    "phase": "alert",
+    "value": 77.92677303329337,
+    "time": "2026-12-01T22:21:18.814Z"
+  },
+  {
+    "state": "inactive",
+    "value": 77.92677303329337,
+    "timestamp": "2026-12-01T22:21:18.821Z"
+  },
+  {
+    "phase": "alert",
+    "value": 77.92677303329337,
+    "time": "2026-12-01T22:21:24.065Z"
+  },
+  {
+    "state": "inactive",
+    "value": 77.92677303329337,
+    "timestamp": "2026-12-01T22:21:24.071Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.53169991904659,
+    "time": "2026-12-01T22:21:29.323Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.53169991904659,
+    "timestamp": "2026-12-01T22:21:29.327Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.53169991904659,
+    "time": "2026-12-01T22:21:34.563Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.53169991904659,
+    "timestamp": "2026-12-01T22:21:34.578Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.53169991904659,
+    "time": "2026-12-01T22:21:39.804Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.53169991904659,
+    "timestamp": "2026-12-01T22:21:39.810Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.41016733786263,
+    "time": "2026-12-01T22:21:45.058Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.41016733786263,
+    "timestamp": "2026-12-01T22:21:45.064Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.41016733786263,
+    "time": "2026-12-01T22:21:50.284Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.41016733786263,
+    "timestamp": "2026-12-01T22:21:50.289Z"
+  },
+  {
+    "phase": "alert",
+    "value": 79.41016733786263,
+    "time": "2026-12-01T22:21:55.548Z"
+  },
+  {
+    "state": "inactive",
+    "value": 79.41016733786263,
+    "timestamp": "2026-12-01T22:21:55.557Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.2266695359013,
+    "time": "2026-12-01T22:22:00.884Z"
+  },
+  {
+    "state": "inactive",
+    "value": 80.2266695359013,
+    "timestamp": "2026-12-01T22:22:00.892Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.2266695359013,
+    "time": "2026-12-01T22:22:06.186Z"
+  },
+  {
+    "state": "inactive",
+    "value": 80.2266695359013,
+    "timestamp": "2026-12-01T22:22:06.193Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.2266695359013,
+    "time": "2026-12-01T22:22:11.446Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.2266695359013 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.02266695359013e+01"
+    },
+    "elapsedSeconds": 3.76,
+    "timestamp": "2026-12-01T22:22:11.456Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.13792820765062,
+    "time": "2026-12-01T22:22:16.703Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.2266695359013 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.02266695359013e+01"
+    },
+    "elapsedSeconds": 9.011,
+    "timestamp": "2026-12-01T22:22:16.707Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.13792820765062,
+    "time": "2026-12-01T22:22:21.935Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.2266695359013 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.02266695359013e+01"
+    },
+    "elapsedSeconds": 14.243,
+    "timestamp": "2026-12-01T22:22:21.940Z"
+  },
+  {
+    "phase": "alert",
+    "value": 80.13792820765062,
+    "time": "2026-12-01T22:22:27.186Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.13792820765062 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.013792820765062e+01"
+    },
+    "elapsedSeconds": 19.494,
+    "timestamp": "2026-12-01T22:22:27.190Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.18724830151557,
+    "time": "2026-12-01T22:22:32.442Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.13792820765062 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.013792820765062e+01"
+    },
+    "elapsedSeconds": 24.75,
+    "timestamp": "2026-12-01T22:22:32.446Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.18724830151557,
+    "time": "2026-12-01T22:22:37.689Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 80.13792820765062 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.013792820765062e+01"
+    },
+    "elapsedSeconds": 29.999,
+    "timestamp": "2026-12-01T22:22:37.695Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.19175709879389,
+    "time": "2026-12-01T22:22:42.928Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.18724830151557 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.118724830151557e+01"
+    },
+    "elapsedSeconds": 35.237,
+    "timestamp": "2026-12-01T22:22:42.933Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.19175709879389,
+    "time": "2026-12-01T22:22:48.164Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.18724830151557 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.118724830151557e+01"
+    },
+    "elapsedSeconds": 40.472,
+    "timestamp": "2026-12-01T22:22:48.168Z"
+  },
+  {
+    "phase": "alert",
+    "value": 81.19175709879389,
+    "time": "2026-12-01T22:22:53.459Z"
+  },
+  {
+    "alert": {
+      "labels": {
+        "alertname": "RAMUsageCritical",
+        "instance": "localhost:9100",
+        "job": "node",
+        "severity": "critical"
+      },
+      "annotations": {
+        "description": "RAM usage is 81.19175709879389 percent.",
+        "summary": "RAM usage reached critical threshold"
+      },
+      "state": "pending",
+      "activeAt": "2026-12-01T22:22:07.696281154Z",
+      "value": "8.119175709879389e+01"
+    },
+    "elapsedSeconds": 45.767,
+    "timestamp": "2026-12-01T22:22:53.464Z"
+  },
+  {
+    "result": {
+      "exitCode": 0,
+      "stdout": "Adaptive ram started, target=82%, initial=855, allocated=855 MiB\nMetric=35.82% target=82% duty=0% allocated=855 MiB available=350.9 MiB\nPage sweep checksum=218880\nMetric=80.35% target=82% duty=0% allocated=855 MiB available=352.1 MiB\nPage sweep checksum=218880\nMetric=81.57% target=82% duty=0% allocated=855 MiB available=351.5 MiB\nPage sweep checksum=218880\nMetric=81.53% target=82% duty=0% allocated=855 MiB available=369.3 MiB\nPage sweep checksum=218880\nMetric=80.81% target=82% duty=0% allocated=855 MiB available=362.3 MiB\nPage sweep checksum=222976\nMetric=80.95% target=82% duty=0% allocated=871 MiB available=348.1 MiB\nPage sweep checksum=222976\nMetric=81.72% target=82% duty=0% allocated=871 MiB available=344.8 MiB\nPage sweep checksum=222976\nMetric=81.34% target=82% duty=0% allocated=871 MiB available=401.0 MiB\nPage sweep checksum=222976\nMetric=79.10% target=82% duty=0% allocated=871 MiB available=398.9 MiB\nMetric=78.89% target=82% duty=0% allocated=887 MiB available=381.3 MiB\nPage sweep checksum=227072\nMetric=79.99% target=82% duty=0% allocated=887 MiB available=383.2 MiB\nPage sweep checksum=227072\nMetric=79.87% target=82% duty=0% allocated=887 MiB available=380.3 MiB\nPage sweep checksum=231168\nMetric=80.03% target=82% duty=0% allocated=903 MiB available=366.8 MiB\nPage sweep checksum=231168\nMetric=80.74% target=82% duty=0% allocated=903 MiB available=370.2 MiB\nPage sweep checksum=235264\nMetric=80.39% target=82% duty=0% allocated=919 MiB available=365.5 MiB\nPage sweep checksum=235264\nMetric=80.81% target=82% duty=0% allocated=919 MiB available=388.9 MiB\nPage sweep checksum=239360\nMetric=79.86% target=82% duty=0% allocated=935 MiB available=363.4 MiB\nPage sweep checksum=239360\nMetric=81.27% target=82% duty=0% allocated=935 MiB available=371.0 MiB\nPage sweep checksum=239360\nMetric=79.98% target=82% duty=0% allocated=935 MiB available=393.5 MiB\nPage sweep checksum=239360\nMetric=77.93% target=82% duty=0% allocated=935 MiB available=426.2 MiB\nPage sweep checksum=247552\nMetric=79.53% target=82% duty=0% allocated=967 MiB available=396.6 MiB\nPage sweep checksum=247552\nMetric=79.41% target=82% duty=0% allocated=967 MiB available=394.8 MiB\nPage sweep checksum=251648\nMetric=80.23% target=82% duty=0% allocated=983 MiB available=398.9 MiB\nPage sweep checksum=251648\nMetric=80.14% target=82% duty=0% allocated=983 MiB available=374.6 MiB\nPage sweep checksum=255744\nMetric=81.19% target=82% duty=0% allocated=999 MiB available=366.3 MiB\nPage sweep checksum=255744\nMetric=81.19% target=82% duty=0% allocated=999 MiB available=358.0 MiB\nPage sweep checksum=255744\nMemory released\n",
+      "stderr": ""
+    },
+    "error": null
+  },
+  {
+    "phase": "cleanup",
+    "value": 81.19175709879389,
+    "time": "2026-12-01T22:22:55.717Z"
+  },
+  {
+    "phase": "cleanup",
+    "value": 28.961644481334602,
+    "time": "2026-12-01T22:23:00.735Z"
+  }
+]
