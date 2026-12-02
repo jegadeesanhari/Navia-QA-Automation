@@ -9,10 +9,14 @@ Technical assessment framework for simulated Android trading workflows and Linux
 | Android final regression | 11 | 9 | 2 | [Allure](https://jegadeesanhari.github.io/Navia-QA-Automation/android/) |
 | Monitoring full regression | 18 | 16 | 2 | [Allure](https://jegadeesanhari.github.io/Navia-QA-Automation/monitoring/) |
 | Monitoring targeted retest | 2 | 2 | 0 | [Allure](https://jegadeesanhari.github.io/Navia-QA-Automation/monitoring-retest/) |
+| Jenkins #5 monitoring smoke | 3 | 3 | 0 | Evidence bundle |
+| Jenkins #6 Android smoke | 2 | 2 | 0 | Evidence bundle |
+| Jenkins #7 Android full | 11 | 9 | 2 | Evidence bundle |
+| Jenkins #8 monitoring full | 18 | 17 | 1 | Evidence bundle |
 
 [Report dashboard](https://jegadeesanhari.github.io/Navia-QA-Automation/) · [Defect and limitation register](docs/Defect_Register.md)
 
-All 18 monitoring scenarios passed across separate executions, not in a single full regression. Android A06 and A11 have open defect candidates; A12 was not executed. iOS execution is blocked. Jenkins execution is pending. Reports are manually published snapshots on `gh-pages`; no custom GitHub Actions test pipeline is configured.
+All 18 monitoring scenarios passed across separate executions, not in a single full regression. Android A06 and A11 have open defect candidates; A12 was not executed. iOS execution is blocked. Jenkins smoke and full regressions have been executed. Reports are manually published snapshots on `gh-pages`; no custom GitHub Actions test pipeline is configured.
 
 ## Technology and design
 
@@ -24,7 +28,7 @@ All 18 monitoring scenarios passed across separate executions, not in a single f
 | Linux workloads | Python 3, stress-ng, Linux utilities |
 | Observability | Prometheus, Node Exporter, Process Exporter, Blackbox Exporter, Alertmanager, Grafana |
 | Reporting | Allure, Playwright HTML, console reports |
-| Version control / CI | GitHub; Jenkins planned |
+| Version control / CI | GitHub; Jenkins 2.580.3 |
 
 TypeScript was selected to share language, utilities and dependency management between mobile and monitoring suites. Appium drives native Android; Playwright validates HTTP APIs and monitoring metrics rather than native mobile screens. This is a deviation from the requested Java stack; evaluator approval has not been confirmed. Versions above describe the assessment environment or declared dependency ranges; use the lockfile for exact npm dependencies.
 
@@ -67,7 +71,7 @@ copy .env.example .env
 npx tsc --noEmit
 ```
 
-Populate `.env` locally. Never commit credentials. `npm test` is currently a placeholder; use the explicit runner commands below. Appium, its Android driver, Android SDK, Java and Linux monitoring services are external prerequisites, not installed by `npm ci`.
+Populate `.env` locally. Never commit credentials. Use the explicit npm scripts below; `npm test` chains Android and monitoring and stops on the first failure. Appium, its Android driver, Android SDK, Java and Linux monitoring services are external prerequisites, not installed by `npm ci`.
 
 ## Environment configuration
 
@@ -166,9 +170,41 @@ Original reports and evidence remain local under `evidence/` and generated repor
 
 - iOS: actual XCUITest execution is not available because macOS/Xcode infrastructure is unavailable. This mandatory assessment requirement remains unmet.
 - Java: TypeScript substitution is not confirmed as accepted by the evaluator.
-- Monitoring: constrained WSL resources can affect workload timing and repeatability; latest full run was 16/18, followed by 2/2 successful retests.
-- Jenkins: installation, Jenkinsfile and successful pipeline evidence are pending. Jenkins is intended to be the only configured test CI pipeline.
+- Monitoring: constrained WSL resources can affect workload timing and repeatability; local full run was 16/18, followed by 2/2 successful retests; latest Jenkins full run was 17/18.
+- Jenkins: two successful isolated smoke builds and two completed full regressions with assertion failures. Jenkins is the only configured test CI pipeline.
 
 ## AI assistance declaration
 
 ChatGPT assisted with planning, framework design, code suggestions, troubleshooting, report publication and documentation. The candidate performed local setup, execution and retests and reviewed results. AI-generated suggestions are not independent execution evidence; actual reports and logs determine recorded outcomes. The candidate should review this declaration and all implementation details before submission.
+
+
+## Jenkins execution
+
+Run Jenkins locally with Java 21; the tested WAR listens on 127.0.0.1:8080. Configure one executor with label `navia-local`, Git Pipeline from SCM (`*/main`, `Jenkinsfile`), and a Secret file credential `navia-env-file` containing the local environment configuration. Keep the credential outside Git. Start the appropriate infrastructure before triggering a build. For monitoring, keep an interactive Ubuntu terminal open; for Android, keep Appium and the emulator running and stop WSL to reduce contention.
+
+| RUN_MODE | Scope |
+|---|---|
+| ANDROID_SMOKE | A01/A02 |
+| MONITORING_SMOKE | S07/S10/S13 |
+| ANDROID | All 11 Android tests |
+| MONITORING | All 18 monitoring tests |
+| SMOKE | Both smoke suites |
+| FULL | Both full suites |
+
+Isolated modes are the validated CI approach. Combined modes are configured but have not achieved a successful combined execution. Pipeline stages: checkout, npm ci/typecheck, selected suite preflight and execution, Allure generation, credential cleanup and artifact archival. Assertion failures correctly fail the build without suppressing reports. The two-hour pipeline timeout is not a test retry mechanism.
+
+```cmd
+npm run typecheck
+npm run test:android:smoke
+npm run test:android
+npm run test:monitoring:smoke
+npm run test:monitoring
+npm run report:android
+npm run report:monitoring
+```
+
+Latest tested CI revision: `ac167ca3f38e70bc923a6f8da0536caec71738c5`. Local Jenkins URLs are not externally accessible. Share sanitized archived evidence separately; CI report publication is pending verification. See [CI summary](docs/Jenkins_Execution_Summary.md), [execution register](docs/Test_Execution_Register.csv), [traceability](docs/Assessment_Traceability.md), [AI declaration](docs/AI_Usage_Declaration.md) and [submission checklist](docs/Submission_Checklist.md).
+
+## Final risk statement
+
+S12 Critical failed in the latest CI run because RAM repeatedly dropped below 80%, resetting the 180-second persistence timer. Earlier successful execution is retained, not substituted for the latest failure. npm reported 14 moderate and one critical dependency vulnerability; remediation and impact assessment are outstanding. Android video evidence has not been verified. No iOS implementation or execution is claimed. A12 was excluded. Mandatory iOS acceptance and Java compliance remain unmet; no assessment score or eligibility is claimed.

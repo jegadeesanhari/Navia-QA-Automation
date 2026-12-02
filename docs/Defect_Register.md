@@ -5,11 +5,11 @@
 | Field | Details |
 |---|---|
 | Project | Navia QA Automation Technical Assessment |
-| Document version | 2.0 |
+| Document version | 3.0 |
 | Prepared by | QA Automation Engineer |
-| Framework baseline | 6514430 (original baseline: bd54f3d) |
+| Framework baseline | ac167ca (original baseline: bd54f3d) |
 | Platforms | Android and Linux Server Monitoring |
-| Document status | Updated after final monitoring retest; Jenkins pending |
+| Document status | Updated after Jenkins full regressions, 2 December 2026 |
 
 ## 2. Purpose
 
@@ -26,7 +26,7 @@ Issues are classified based on observed behavior and supporting evidence. Failed
 | MON-001 | S09 | Incorrect process uptime metric | Major | Resolved |
 | MON-002 | S09 | Unexpected zombie process count | Major | Not Reproduced on Retest |
 | MON-003 | S12 | Memory workload execution timeout | Major | Mitigated |
-| MON-004 | S12 | Critical RAM utilization not sustained | Major | Mitigated; repeatability risk |
+| MON-004 | S12 | Critical RAM utilization not sustained | Major | Intermittent; reproduced in CI |
 | MON-005 | Multiple | WSL interruption during regression | Major | Mitigated |
 | MON-006 | S05 | Memory workload execution timeout | Major | Intermittent; retest passed |
 | MON-007 | S12 High | Workload lifecycle / WSL command timeout | Major | Intermittent; retest passed |
@@ -427,10 +427,27 @@ Assessment evaluator approval of this substitution has not been confirmed.
 | Monitoring fourth full regression | 18 | 16 | 2 |
 | Monitoring final targeted retest | 2 | 2 | 0 |
 
-All 18 monitoring scenarios passed across the full regression and targeted retest; this is not a single 18/18 run. Android A12 was not executed. Android defects remain open. Jenkins execution is pending.
+All 18 monitoring scenarios passed across the full regression and targeted retest; this is not a single 18/18 run. Android A12 was not executed. Android defects remain open. Jenkins smoke builds succeeded; full Android and monitoring builds completed with failures.
 
 Published report snapshots: https://jegadeesanhari.github.io/Navia-QA-Automation/ . Original evidence is retained locally and excluded from the source branch. Publication copies may contain credential redactions.
 
-The framework is frozen at the current baseline pending Jenkins integration. No further workload tuning was performed after the successful targeted retest.
+The framework is frozen at the tested CI baseline. No further workload tuning was performed after the successful targeted retest.
 
 Severity classifications are proposed QA assessments and are subject to stakeholder review.
+
+## 8. Jenkins verification addendum — 2 December 2026
+
+| Issue | Latest CI observation | Current disposition |
+|---|---|---|
+| AND-001 | Build #7 A06: prerequisite buy filled; Sell Review remained disabled | Open; reproduced |
+| AND-002 | Build #7 A11: three rapid taps, transaction count 16 to 18 rather than 17; simulated debit $382.64 instead of $191.32 | Open; reproduced |
+| MON-001 / MON-002 | S09 passed in #8 | Prior dispositions retained |
+| MON-003 | No workload exit failure in #8 Critical | Mitigated, not proven eliminated |
+| MON-004 | #8 Critical failed; baseline 35.82%, allocation 855 to 999 MiB; RAM fell to 79.10% and later 77.93%; persistence reset, 390-second assertion timeout; workload exit 0, cleanup RAM 28.96% | Intermittent, reproduced; exact cause unconfirmed |
+| MON-005 | #8 completed with unchanged WSL boot ID | Mitigated |
+| MON-006 | #8 S05 passed | Intermittent; latest pass |
+| MON-007 | #8 S12 High passed | Intermittent; latest pass |
+
+MON-004 is a workload repeatability issue, not an established Prometheus defect. Preserve the 80% threshold, 180-second persistence and memory safety limits. Dedicated Linux capacity is a recommended remedy, not a verified fix. No further tuning is proposed.
+
+CI evidence: `evidence/jenkins/Build-07-Android-Full/` and `evidence/jenkins/Full-Monitoring-Regression/` (latter archive to be verified). Build #3 failed Android screen readiness and WSL command preflight; isolated execution subsequently succeeded. Resource contention was suspected, not established. Build #4 details are unavailable. Dependency audit: 15 vulnerabilities, including one critical; impact and remediation pending. Earlier exposed Grafana token was revoked; historical evidence requires redaction before sharing.

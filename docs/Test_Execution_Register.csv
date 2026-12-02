@@ -1,0 +1,44 @@
+﻿Case ID,Scenario,Steps (summary),Expected,Actual,Status,Evidence (relative reference),Defect/Issue
+A01,Authentication/relaunch,Login; relaunch; authenticate again,Protected dashboard gated and accessible after valid login,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A01,
+A02,Invalid OTP,Submit invalid OTP; recover with valid login,Invalid OTP rejected; valid login succeeds,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A02,
+A03,Market quotes,Inspect stock and crypto quotes,Quote fields map correctly,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A03,
+A04,Instrument/side,Select instrument and buy/sell,Correct instrument and side,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A04,
+A05,Market buy,Submit buy; reconcile holdings and transaction,One filled buy and correct values,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A05,
+A06,Market sell,Buy prerequisite; select sell; review,Valid sell review enabled and order completes,Sell Review disabled after prerequisite buy,FAIL,Build-07-Android-Full / Allure A06,AND-001
+A07,Limit buy,Enter valid limit and submit,Valid limit order accepted,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A07,
+A08,Invalid quantity/price,Submit invalid values,Invalid input rejected,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A08,
+A09,Portfolio P&L,Compare portfolio and calculated values,P&L reconciles,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A09,
+A10,Order lifecycle,Submit and inspect status/transactions,Order lifecycle and transaction consistent,Assertions passed in Jenkins #7,PASS,Build-07-Android-Full / Allure A10,
+A11,Duplicate prevention,Rapid confirm; reconcile transaction count/debit,One order and one debit,2 transactions; $382.64 debit vs $191.32 expected,FAIL,Build-07-Android-Full / Allure A11,AND-002
+A12,Background/offline recovery,Background or disconnect; resume,Safe recovery,Excluded,NOT EXECUTED,None,Scope gap
+A08-defect,Injected limitValidation,Run clean; inject defect; restore clean,Pass; detect defect; pass,Observed clean/fail/clean locally,DETECTED DEFECT,Local Android defect evidence,Injected defect
+S01+S14+S15,Backend outage and recovery,"Stop/start backend; query probe, alerts, notifications and health script",Failure and recovery detected; firing/resolved delivered,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S01+S14+S15,
+S15,Missing/stale data,Evaluate controlled healthy/unhealthy/missing/stale inputs,Reject unhealthy/missing/stale signals,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S15,
+S11,Concurrency,Run bounded concurrent requests; recover,HTTP and resource metrics remain consistent,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S11,
+S02,CPU overall,Measure baseline; load; recover,CPU rises and recovers,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S02,
+S03,Per-core CPU,Pin load; compare OS and exporter,Correct logical cores and utilization,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S03,
+S04-Warning,CPU Warning,"Apply bounded load; verify persistence, notification and recovery",Correct alert fires and resolves,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S04-Warning,
+S04-High,CPU High,"Apply bounded load; verify persistence, notification and recovery",Correct alert fires and resolves,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S04-High,
+S04-Critical,CPU Critical,"Apply bounded load; verify persistence, notification and recovery",Correct alert fires and resolves,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S04-Critical,
+S08,Disk I/O,Generate bounded read/write; compare metrics,Throughput/IOPS and device metrics valid,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S08,
+S07,Filesystem,Compare filesystem capacity and mount metrics,Capacity and labels agree,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S07,
+S13,Grafana,Check dashboard config and live/historical data,Correct panels and data,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S13,
+S05,RAM,Compare OS metrics; allocate; release,RAM rises and recovers,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S05,
+S06,Process memory,Compare RSS/VSZ and request workload,Process memory separately tracked,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S06,
+S09,Process monitoring,"Compare PID, CPU, memory and uptime",Process metrics valid,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S09,
+S10,Threads,Compare exporter and OS thread count,Thread count agrees,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S10,
+S12-Warning,RAM Warning,Apply adaptive load; verify 180s persistence and recovery,Correct alert fires and resolves,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S12-Warning,
+S12-High,RAM High,Apply adaptive load; verify 180s persistence and recovery,Correct alert fires and resolves,Assertions passed in Jenkins #8,PASS,Full-Monitoring-Regression / Allure S12-High,
+S12-Critical,RAM Critical,Apply adaptive load; verify 180s persistence and recovery,Correct alert fires and resolves,RAM below 80% repeatedly; 390s timeout; cleanup 28.96%,FAIL,Full-Monitoring-Regression / Allure S12-Critical,MON-004
+I01,Authentication/relaunch,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I02,Invalid authentication,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I03,Market quotes,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I04,Market buy,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I05,Market sell,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I06,Limit order validation,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I07,Portfolio P&L,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I08,Order lifecycle,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I09,Background security,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I10,Rapid submission,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I11,Accessibility,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
+I12,Network retry,Not executed,Assessment iOS scenario,Mac/Xcode unavailable,BLOCKED,None,iOS environment
